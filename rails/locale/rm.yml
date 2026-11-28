@@ -1,5 +1,12 @@
 ---
 rm:
+  activerecord:
+    errors:
+      messages:
+        record_invalid: "La validaziun n'è betg reussida: %{errors}"
+        restrict_dependent_destroy:
+          has_many: "Impussibel da stizzar la datasa, perquai ch'ella ha dependenzas: %{record}"
+          has_one: "Impussibel da stizzar la datasa, perquai ch'ella ha ina dependenza: %{record}"
   date:
     abbr_day_names:
     - du
@@ -76,6 +83,13 @@ rm:
         few: circa %{count} onns
         many: circa %{count} onns
         other: circa %{count} onns
+      almost_x_years:
+        few: bunamain %{count} onns
+        many: bunamain %{count} onns
+        one: bunamain in onn
+        other: bunamain %{count} onns
+        two: bunamain %{count} onns
+        zero: bunamain %{count} onns
       half_a_minute: ina mesa minuta
       less_than_x_seconds:
         zero: main che %{count} secundas
@@ -145,12 +159,19 @@ rm:
       exclusion: na stat betg a disposiziun
       greater_than: sto esser pli grond che %{count}
       greater_than_or_equal_to: sto esser pli grond u medem sco %{count}
+      in: sto esser tranter %{count}
       inclusion: n'è betg sin la glista
       invalid: n'è betg valid
       less_than: sto esser pli pitschen che %{count}
       less_than_or_equal_to: sto esser pli pitschen u medem sco %{count}
+      model_invalid: "La validaziun n'è betg reussida: %{errors}"
       not_a_number: è betg in dumber
+      not_an_integer: sto esser in dumber entir
       odd: sto esser spèr
+      other_than: sto esser different da %{count}
+      password_too_long: è memia lung
+      present: sto esser vid
+      required: sto exister
       taken: è gia occupà
       too_long: è memia lung (betg dapli che %{count} caracters)
       too_short: è memia curt (betg pli pauc che %{count} caracters)
@@ -164,6 +185,13 @@ rm:
         few: 'Betg pussaivel da memorisar quest %{model}: %{count} errurs.'
         many: 'Betg pussaivel da memorisar quest %{model}: %{count} errurs.'
         other: 'Betg pussaivel da memorisar quest %{model}: %{count} errurs.'
+  helpers:
+    select:
+      prompt: Per plaschair tscherner
+    submit:
+      create: Crear %{model}
+      submit: Memorisar %{model}
+      update: Actualisar %{model}
   number:
     currency:
       format:
@@ -186,6 +214,35 @@ rm:
       decimal_units:
         format: "%n %u"
         units:
+          billion:
+            few: milliardas
+            many: milliardas
+            one: milliarda
+            other: milliardas
+            two: milliardas
+            zero: milliardas
+          million:
+            few: milliuns
+            many: milliuns
+            one: milliun
+            other: milliuns
+            two: milliuns
+            zero: milliuns
+          quadrillion:
+            few: billiardas
+            many: billiardas
+            one: billiarda
+            other: billiardas
+            two: billiardas
+            zero: billiardas
+          thousand: milli
+          trillion:
+            few: billiuns
+            many: billiuns
+            one: billiun
+            other: billiuns
+            two: billiuns
+            zero: billiuns
           unit: ''
       format:
         delimiter: ''

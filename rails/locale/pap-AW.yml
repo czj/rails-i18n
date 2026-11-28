@@ -111,6 +111,7 @@ pap-AW:
     messages:
       accepted: mester asept'é
       blank: no por keda sin yen'é
+      in: mester ta den %{count}
       password_too_long: ta muchu largu
       present: mester keda bashí
       confirmation: "no ta meskos %{attribute}"

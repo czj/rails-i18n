@@ -116,6 +116,7 @@ dz:
       exclusion: ཟུར་གསོག
       greater_than: "%{count} ལས་སྦོམ་དགོ"
       greater_than_or_equal_to: "%{count} ལས་མང་སུ་ཡང་ན་འདྲན་འདྲ་དགོ"
+      in: "%{count} གི་ནང་འཁོད་དགོ"
       inclusion: ཐོ་ཡིག་གི་གྲངས་སུ་མིན་འདུག
       invalid: ཆ་མེད་ཨིན
       less_than: "%{count} ལས་ཉུང་སུ་ཅིག་དགོ"
@@ -125,6 +126,7 @@ dz:
       not_an_integer: ཧྲིལ་གྲངས་དགོ
       odd: ཡ་ཨང་དགོ
       other_than: "%{count} ལས་སོ་སོ་ཅིག་དགོ"
+      password_too_long: གནམ་མེད་ས་མེད་རིངམ་ཨིན
       present: ས་སྟོང་བཞག་དགོ
       required: དགོ་རང་དགོ
       taken: ཧེ་མ་ལས་འབག་ཚར་ཡི

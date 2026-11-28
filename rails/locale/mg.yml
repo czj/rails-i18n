@@ -122,6 +122,7 @@ mg:
       exclusion: Tsy misy
       greater_than: Tsy mihoatra ny %{count}
       greater_than_or_equal_to: tsy maintsy mihoatra na mitovy amin'ny à %{count}
+      in: tsy maintsy ao anatin'ny %{count}
       inclusion: tsy ao anaty lisitra
       invalid: tsy ekena
       less_than: tsy maintsy kely noho ny %{count}

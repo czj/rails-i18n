@@ -118,6 +118,7 @@ st:
       exclusion: e bolokiloe
       greater_than: e tlameha e be kholo ho %{count}
       greater_than_or_equal_to: e tlameha e be kholo kapa e lekane le %{count}
+      in: e tlameha ho ba ka hare ho %{count}
       inclusion: ha ea kenyelletsoa lenaneng
       invalid: ha e sebetse
       less_than: e tlameha e be nyane ho %{count}
