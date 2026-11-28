@@ -3,7 +3,7 @@ uz:
   activerecord:
     errors:
       messages:
-        record_invalid: "%{errors}ta hato bor."
+        record_invalid: "Tekshiruvdan o'tmadi: %{errors}"
   date:
     abbr_day_names:
     - Ya

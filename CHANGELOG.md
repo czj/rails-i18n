@@ -24,7 +24,11 @@
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
 - Chinese (zh-CN, zh-HK, zh-TW, zh-YUE), Uyghur (ug): Fix `errors.messages.other_than`, which read as a length message ("cannot be %{count} characters")
-- Galician (gl): Swap `errors.messages.even` and `errors.messages.odd`
+- Albanian (sq): Fix `errors.messages.other_than`, which read "must be greater than"
+- Bulgarian (bg), Galician (gl), Romanian (ro): Swap `errors.messages.even` and `errors.messages.odd`
+- Dzongkha (dz): Write `precision` with ASCII digits, the Tibetan ones loaded as strings and made the number helpers raise
+- Czech (cs), Hungarian (hu), Romanian (ro), Uzbek (uz): Fix `activerecord.errors.messages.record_invalid` (Slovak spelling in cs, missing colon in hu and ro, and in uz a sentence that read `%{errors}` as a count)
+- Hindi (hi), Malay (ms): Fix a typo in `errors.messages.odd` and `errors.messages.less_than_or_equal_to`
 - Macedonian (mk), Uyghur (ug): Fix `number.human.decimal_units.units`, where thousand to quadrillion were shifted or held storage units
 - Malayalam (ml): Set `number.percentage.format.format` to `%n%`, it was empty so percentages rendered as an empty string
 - Slovenian (sl): Translate `activerecord.errors.messages.record_invalid`, it was empty

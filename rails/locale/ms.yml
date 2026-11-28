@@ -115,7 +115,7 @@ ms:
       inclusion: tidak termasuk dalam senarai
       invalid: adalah tidak laku
       less_than: mesti kurang daripada %{count}
-      less_than_or_equal_to: mesti kurang daripada atat sama dengan %{count}
+      less_than_or_equal_to: mesti kurang daripada atau sama dengan %{count}
       not_a_number: bukan nombor
       not_an_integer: mestilah integer
       odd: mesti ganjil

@@ -3,7 +3,7 @@ cs:
   activerecord:
     errors:
       messages:
-        record_invalid: 'Validace je neúspešná: %{errors}'
+        record_invalid: 'Validace je neúspěšná: %{errors}'
         restrict_dependent_destroy:
           has_one: Nemůžu smazat položku protože existuje závislá/ý/é %{record}
           has_many: Nemůžu smazat položku protože existuje závislé/ý %{record}

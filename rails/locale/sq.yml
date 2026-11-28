@@ -123,7 +123,7 @@ sq:
       not_a_number: s’është numër
       not_an_integer: duhet të jetë numër i plotë
       odd: duhet të jetë tek
-      other_than: duhet të jetë më shumë se %{count}
+      other_than: duhet të jetë i ndryshëm nga %{count}
       present: duhet të jetë e zbrazët
       required: duhet të ekzistojë
       taken: është zënë tashmë
