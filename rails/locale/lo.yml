@@ -105,7 +105,7 @@ lo:
       header: ບໍ່ສາມາດບັນທຶກ %{model} ໄດ້ເນື່ອງຈາກ ເກີດ %{count} ຂໍ້ຜິດພາດ
   helpers:
     select:
-      prompt: โปรดเลือก
+      prompt: ກະລຸນາເລືອກ
   number:
     currency:
       format:

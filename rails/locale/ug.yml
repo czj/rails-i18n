@@ -122,7 +122,7 @@ ug:
       not_a_number: سان ئەمەس
       not_an_integer: پۈتۈن سان ئەمەس
       odd: تاق سان
-      other_than: ئىناۋەتسىز ئۇزۇنلۇق (%{count} ھەرىپ بولماسلىقى كېرەك)
+      other_than: "%{count} غا تەڭ ئەمەس"
       present: بوش بولىشى كېرەك
       taken: ئىشلىتىپ بولۇنغان
       too_long:
@@ -168,9 +168,9 @@ ug:
         units:
           billion: مىليارد
           million: مىليون
-          quadrillion: گېگابايت
+          quadrillion: كۋادرىليون
           thousand: مىڭ
-          trillion: مېگا
+          trillion: تىرىليون
           unit: ''
       format:
         delimiter: ''

@@ -102,7 +102,7 @@ zh-YUE:
       not_a_number: 唔係一個數字
       not_an_integer: 要係整數
       odd: 要係單數
-      other_than: 唔可以係%{count} 個字
+      other_than: 唔可以等於%{count}
       present: 一定要空白
       required: 必須存在
       taken: 已經用緊

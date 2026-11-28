@@ -5,7 +5,7 @@ oc:
       messages:
         record_invalid: La validacion a fracassat : %{errors}
         restrict_dependent_destroy:
-          has_one: Podètz pas suprimir l’enregistrament perque i a una dependéncia
+          has_one: Podètz pas suprimir l’enregistrament perque i a una dependéncia %{record}
           has_many: Podètz pas suprimir l’enregistrament perque i a %{record} dependéncias
   date:
     abbr_day_names:

@@ -23,6 +23,15 @@
 - Turkish (tr): Add missing keys (`datetime.relative`, `errors.messages.in`, `errors.messages.password_too_long`, `number.currency.format.negative_format`, `number.format.round_mode`, storage units)
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
+- Chinese (zh-CN, zh-HK, zh-TW, zh-YUE), Uyghur (ug): Fix `errors.messages.other_than`, which read as a length message ("cannot be %{count} characters")
+- Galician (gl): Swap `errors.messages.even` and `errors.messages.odd`
+- Macedonian (mk), Uyghur (ug): Fix `number.human.decimal_units.units`, where thousand to quadrillion were shifted or held storage units
+- Malayalam (ml): Set `number.percentage.format.format` to `%n%`, it was empty so percentages rendered as an empty string
+- Slovenian (sl): Translate `activerecord.errors.messages.record_invalid`, it was empty
+- Occitan (oc): Add the missing `%{record}` to `activerecord.errors.messages.restrict_dependent_destroy.has_one`
+- Lao (lo): Write `helpers.select.prompt` in Lao, it was in Thai
+- Bulgarian (bg), Urdu (ur): Remove a stray Latin letter from `errors.messages.too_long`
+- Uzbek (uz): Fix the spelling of "bo'sh" in `errors.messages.blank` and `errors.messages.empty`
 
 ## 8.1.0 (2025-11-24)
 
