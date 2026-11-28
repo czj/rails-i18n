@@ -102,7 +102,7 @@ zh-CN:
       not_a_number: 不是数字
       not_an_integer: 必须是整数
       odd: 必须为单数
-      other_than: 长度非法（不可为%{count}个字符）
+      other_than: 必须不等于%{count}
       present: 必须是空白
       required: 必须存在
       taken: 已经被使用

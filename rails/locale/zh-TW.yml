@@ -106,7 +106,7 @@ zh-TW:
       not_a_number: 不是數字
       not_an_integer: 必須是整數
       odd: 必須是奇數
-      other_than: 不可以是%{count}個字
+      other_than: 必須不等於%{count}
       password_too_long: 密碼過長
       present: 必須是空白
       required: 必須存在

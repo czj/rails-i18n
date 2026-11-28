@@ -3,7 +3,7 @@ hu:
   activerecord:
     errors:
       messages:
-        record_invalid: Sikertelen validálás %{errors}
+        record_invalid: 'Sikertelen validálás: %{errors}'
   date:
     abbr_day_names:
     - v.

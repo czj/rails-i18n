@@ -3,7 +3,7 @@ ug:
   activerecord:
     errors:
       messages:
-        record_invalid: "%{errors} دا خاتالىق بار"
+        record_invalid: 'تەكشۈرۈش مەغلۇپ بولدى: %{errors}'
         restrict_dependent_destroy:
           has_one: "%{record} بۇ مەلۇماتنى ئىشلىتىدۇ، شۇڭا ئۆچۈرگىلى بولمايدۇ"
           has_many: "%{record} بۇ مەلۇماتنى ئىشلىتىدۇ، شۇڭا ئۆچۈرگىلى بولمايدۇ"
@@ -122,7 +122,7 @@ ug:
       not_a_number: سان ئەمەس
       not_an_integer: پۈتۈن سان ئەمەس
       odd: تاق سان
-      other_than: ئىناۋەتسىز ئۇزۇنلۇق (%{count} ھەرىپ بولماسلىقى كېرەك)
+      other_than: "%{count} غا تەڭ ئەمەس"
       present: بوش بولىشى كېرەك
       taken: ئىشلىتىپ بولۇنغان
       too_long:
@@ -168,9 +168,9 @@ ug:
         units:
           billion: مىليارد
           million: مىليون
-          quadrillion: گېگابايت
+          quadrillion: كۋادرىليون
           thousand: مىڭ
-          trillion: مېگا
+          trillion: تىرىليون
           unit: ''
       format:
         delimiter: ''

@@ -118,7 +118,7 @@ hi:
       less_than_or_equal_to: "%{count} से कम या बराबर होना आवश्यक है"
       not_a_number: कोई संख्या नहीं है
       not_an_integer: एक पूर्णांक होना चाहिए
-      odd: विसम होना चाहिए
+      odd: विषम होना चाहिए
       taken: पहले ही ले लिया गया है
       too_long: अत्यधिक लंबा है (अधिकतम %{count} वर्ण हैं)
       too_short: अत्यधिक छोटा है (न्यूनतम %{count} वर्ण हैं)
@@ -156,10 +156,10 @@ hi:
         format: "%n %u"
         units:
           billion: अरब
-          million: दस करोड़
-          quadrillion: करोड़ शंख
+          million: दस लाख
+          quadrillion: पद्म
           thousand: हज़ार
-          trillion: खरब
+          trillion: दस खरब
           unit: ''
       format:
         delimiter: ''

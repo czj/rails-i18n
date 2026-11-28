@@ -130,7 +130,7 @@ tr:
       not_a_number: geçerli bir sayı değil
       not_an_integer: tam sayı olmalı
       odd: tek olmalı
-      other_than: "%{count} karakterden oluşamaz"
+      other_than: "%{count} sayısından farklı olmalı"
       password_too_long: çok uzun
       present: boş bırakılmalı
       required: doldurulmalı

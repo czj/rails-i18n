@@ -161,11 +161,11 @@ mk:
       decimal_units:
         format: "%n %u"
         units:
-          billion: илјади
+          billion: милјарди
           million: милјони
-          quadrillion: милјарди
-          thousand: трилјони
-          trillion: квадрилјони
+          quadrillion: квадрилјони
+          thousand: илјади
+          trillion: трилјони
           unit: ''
       format:
         delimiter: ''

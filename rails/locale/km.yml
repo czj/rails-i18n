@@ -89,7 +89,7 @@ km:
       confirmation: ផ្ទៀងផ្ទាត់មិនត្រូវនឹង %{attribute}
       empty: មិនអាចរំលង
       equal_to: ត្រូវតែស្មើ %{count}
-      even: ត្រូវតែជាចំនួនគត់
+      even: ត្រូវតែជាចំនួនគូ
       exclusion: មិនអនុញ្ញាតឱ្យប្រើ
       greater_than: ត្រូវតែច្រើនជាង %{count}
       greater_than_or_equal_to: ត្រូវតែច្រើនជាងឬស្មើ %{count}

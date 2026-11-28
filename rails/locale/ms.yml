@@ -111,11 +111,11 @@ ms:
       even: mesti genap
       exclusion: telah terpelihara
       greater_than: mesti lebih dari %{count}
-      greater_than_or_equal_to: mesti melibihi atau sama dengan %{count}
+      greater_than_or_equal_to: mesti melebihi atau sama dengan %{count}
       inclusion: tidak termasuk dalam senarai
       invalid: adalah tidak laku
       less_than: mesti kurang daripada %{count}
-      less_than_or_equal_to: mesti kurang daripada atat sama dengan %{count}
+      less_than_or_equal_to: mesti kurang daripada atau sama dengan %{count}
       not_a_number: bukan nombor
       not_an_integer: mestilah integer
       odd: mesti ganjil
@@ -132,8 +132,8 @@ ms:
     template:
       body: 'Terdapat masalah dengan medan data tersebut:'
       header:
-        one: "%{count} ralat menhalang  %{model} ini dari disimpan"
-        other: "%{count} ralat menhalang %{model} ini dari disimpan"
+        one: "%{count} ralat menghalang %{model} ini dari disimpan"
+        other: "%{count} ralat menghalang %{model} ini dari disimpan"
   helpers:
     select:
       prompt: Sila pilih

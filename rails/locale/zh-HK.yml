@@ -102,7 +102,7 @@ zh-HK:
       not_a_number: 必須是數字
       not_an_integer: 必須是整數
       odd: 必須是單數
-      other_than: 不可以是%{count}個字
+      other_than: 必須不等於%{count}
       present: 必定要是空白
       required: 必須存在
       taken: 已被使用

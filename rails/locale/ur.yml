@@ -3,7 +3,7 @@ ur:
   activerecord:
     errors:
       messages:
-        record_invalid: 'توثیق میں نا کا می: %{errors}'
+        record_invalid: 'توثیق میں ناکامی: %{errors}'
         restrict_dependent_destroy:
           has_one: ایک منحصر %{record} کی موجودگی کے باعث اس ریکارڈ کو حذف نہیں کیا
             جا سکتا
@@ -129,9 +129,9 @@ ur:
       taken: پہلے سے ہی استعمال میں ہے
       too_long:
         one: بہت طویل ہے (زیادہ سے زیادہ ایک حرف)
-        other: iبہت طویل ہے (زیادہ سے زیادہ %{count} حروف)
+        other: بہت طویل ہے (زیادہ سے زیادہ %{count} حروف)
       too_short:
-        one: بہت چھوٹا ہے (کم از کم اکی حرف)
+        one: بہت چھوٹا ہے (کم از کم ایک حرف)
         other: بہت چھوٹا ہے (کم از کم %{count} حروف)
       wrong_length:
         one: غلط طوالت (ایک حرف ہونا چاہئے)
@@ -173,7 +173,7 @@ ur:
           quadrillion: کواڈریلن
           thousand: ہزار
           trillion: ٹریلن
-          unit: Rs
+          unit: ''
       format:
         delimiter: ''
         precision: 0

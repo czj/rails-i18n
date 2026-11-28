@@ -3,7 +3,7 @@ fa:
   activerecord:
     errors:
       messages:
-        record_invalid: رکورد نامعتبر است %{errors}
+        record_invalid: 'رکورد نامعتبر است: %{errors}'
         restrict_dependent_destroy:
           has_one: نمی توان رکورد را حذف کرد بخاطر اینکه یک %{record} وابسته وجود
             دارد
@@ -123,7 +123,7 @@ fa:
       invalid: نامعتبر است
       less_than: باید کمتر از %{count} باشد
       less_than_or_equal_to: باید کمتر یا برابر %{count} باشد
-      model_invalid: رکورد نامعتبر است %{errors}
+      model_invalid: 'رکورد نامعتبر است: %{errors}'
       not_a_number: عدد نیست
       not_an_integer: عدد صحیح نیست
       odd: باید فرد باشد

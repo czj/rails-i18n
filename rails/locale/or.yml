@@ -66,8 +66,8 @@ or:
         one: ପାଖାପାଖି %{count} ମାସ
         other: ପାଖାପାଖି %{count} ମାସ
       about_x_years:
-        one: ପାଖାପାଖି %{count} year
-        other: ପାଖାପାଖି %{count} years
+        one: ପାଖାପାଖି %{count} ବର୍ଷ
+        other: ପାଖାପାଖି %{count} ବର୍ଷ
       almost_x_years:
         one: ଅଳ୍ପ ଉଣ %{count} ବର୍ଷ
         other: ଅଳ୍ପ ଉଣ %{count} ବର୍ଷ
@@ -149,8 +149,8 @@ or:
       delimiter: ","
       precision: 3
       separator: "."
-      significant: ମିଥ୍ଯା
-      strip_insignificant_zeros: ମିଥ୍ଯା
+      significant: false
+      strip_insignificant_zeros: false
     human:
       decimal_units:
         format: "%n %u"
