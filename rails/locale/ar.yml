@@ -166,13 +166,7 @@ ar:
       not_a_number: يجب أن يكون محتوى %{attribute} رقماً
       not_an_integer: يجب أن يكون عدد %{attribute} عدد صحيحاً
       odd: يجب أن يكون عدد %{attribute} عدداً فردياً
-      other_than:
-        zero: طول %{attribute} يجب ألاّ يكون صفر حرف
-        one: طول %{attribute} يجب ألاّ يكون حرفاً واحداً
-        two: طول %{attribute} يجب ألاّ يكون حرفان
-        few: طول %{attribute} يجب ألاّ يكون %{count} أحرف
-        many: طول %{attribute} يجب ألاّ يكون %{count} حرفاً
-        other: طول %{attribute} يجب ألاّ يكون %{count} حرفاً
+      other_than: يجب أن يكون عدد %{attribute} مختلفاً عن %{count}
       present: يجب ترك حقل %{attribute} فارغاً
       taken: حقل %{attribute} محجوز مسبقاً
       too_long:
