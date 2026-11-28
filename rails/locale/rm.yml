@@ -140,6 +140,13 @@ rm:
         few: "%{count} mais"
         many: "%{count} mais"
         other: "%{count} mais"
+      x_years:
+        few: "%{count} onns"
+        many: "%{count} onns"
+        one: in onn
+        other: "%{count} onns"
+        two: "%{count} onns"
+        zero: "%{count} onns"
     prompts:
       second: secundas
       minute: minutas
