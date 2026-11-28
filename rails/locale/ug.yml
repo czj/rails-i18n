@@ -120,7 +120,7 @@ ug:
       invalid: ئىناۋەتسىز
       less_than: "%{count} دىن كىچىك"
       less_than_or_equal_to: "%{count} دىن كىچىك ياكى تەڭ"
-      model_invalid: "%{errors} دا خاتالىق بار"
+      model_invalid: 'تەكشۈرۈش مەغلۇپ بولدى: %{errors}'
       not_a_number: سان ئەمەس
       not_an_integer: پۈتۈن سان ئەمەس
       odd: تاق سان

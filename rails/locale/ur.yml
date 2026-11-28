@@ -122,7 +122,7 @@ ur:
       invalid: باطل ہے
       less_than: "%{count} سے کم ہونا چاہیے"
       less_than_or_equal_to: "%{count} سے کم یا اس کے برابر ہونا چاہیے"
-      model_invalid: "توثیق میں نا کا می: %{errors}"
+      model_invalid: 'توثیق میں ناکامی: %{errors}'
       not_a_number: ایک نمبر نہیں ہے
       not_an_integer: ایک عدد صحیح ہونا ضروری ہے
       odd: طاق ہونا ضروری ہے
