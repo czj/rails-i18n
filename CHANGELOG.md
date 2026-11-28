@@ -29,7 +29,7 @@
 - Khmer (km): Fix `errors.messages.even`, which read "must be an integer"
 - Hindi (hi, hi-IN): Fix `number.human.decimal_units.units` million (दस लाख, it read 100 million in hi and was garbled in hi-IN), trillion and quadrillion
 - Urdu (ur): Empty `number.human.decimal_units.units.unit`, which appended "Rs" to every number
-- Odia (or): Set `number.format.significant` and `strip_insignificant_zeros` to `false`, an Odia word made them true and rounded 1234.5678 to 1230
+- Odia (or): Set `number.format.significant` and `strip_insignificant_zeros` to `false`, an Odia word made them true and rounded 1234.5678 to 1230; translate the English "year" left in `datetime.distance_in_words.about_x_years`
 - Arabic (ar): Fix `errors.messages.equal_to`, which spoke of a length
 - Portuguese (pt): Fix `errors.messages.present`, which read "can't be blank"
 - Lao (lo): Remove the Thai "น." from `time.formats.long` and `short`
