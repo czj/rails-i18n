@@ -121,6 +121,7 @@ ur:
       invalid: باطل ہے
       less_than: "%{count} سے کم ہونا چاہیے"
       less_than_or_equal_to: "%{count} سے کم یا اس کے برابر ہونا چاہیے"
+      model_invalid: "توثیق میں نا کا می: %{errors}"
       not_a_number: ایک نمبر نہیں ہے
       not_an_integer: ایک عدد صحیح ہونا ضروری ہے
       odd: طاق ہونا ضروری ہے
@@ -153,6 +154,7 @@ ur:
       format:
         delimiter: ","
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -161,6 +163,7 @@ ur:
     format:
       delimiter: ","
       precision: 0
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -185,10 +188,13 @@ ur:
           byte:
             one: Byte
             other: Bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

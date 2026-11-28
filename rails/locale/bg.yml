@@ -116,6 +116,7 @@ bg:
       invalid: съдържа невярна стойност
       less_than: трябва да има стойност, по-малка от %{count}
       less_than_or_equal_to: трябва да има стойност, по-малка или равна на %{count}
+      model_invalid: "имаше грешки: %{errors}"
       not_a_number: не е число
       not_an_integer: не е цяло число
       odd: трябва да е четно
@@ -140,6 +141,7 @@ bg:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -148,6 +150,7 @@ bg:
     format:
       delimiter: " "
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -179,6 +182,7 @@ bg:
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

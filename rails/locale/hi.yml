@@ -116,6 +116,7 @@ hi:
       invalid: अवैध है
       less_than: "%{count} से कम होना चाहिए"
       less_than_or_equal_to: "%{count} से कम या बराबर होना आवश्यक है"
+      model_invalid: "सत्यापन विफल: %{errors}"
       not_a_number: कोई संख्या नहीं है
       not_an_integer: एक पूर्णांक होना चाहिए
       odd: विसम होना चाहिए
@@ -140,6 +141,7 @@ hi:
       format:
         delimiter: ","
         format: "%u%n"
+        negative_format: "-%u%n"
         precision: 2
         separator: "."
         significant: false
@@ -148,6 +150,7 @@ hi:
     format:
       delimiter: ","
       precision: 3
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -172,13 +175,17 @@ hi:
           byte:
             one: Byte
             other: Bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

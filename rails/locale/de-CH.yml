@@ -159,6 +159,7 @@ de-CH:
       format:
         delimiter: "'"
         format: "%u %n"
+        negative_format: "-%u %n"
         precision: 2
         separator: "."
         significant: false
@@ -206,6 +207,7 @@ de-CH:
           mb: MB
           pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

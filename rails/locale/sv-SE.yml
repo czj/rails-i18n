@@ -150,6 +150,7 @@ sv-SE:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -189,6 +190,7 @@ sv-SE:
           mb: MB
           pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

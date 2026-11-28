@@ -118,6 +118,7 @@ eo:
       invalid: estas nevalida
       less_than: devas malsuperi %{count}
       less_than_or_equal_to: devas malsuperi aŭ egali %{count}
+      model_invalid: "Validado malsukcesis: %{errors}"
       not_a_number: ne estas nombro
       not_an_integer: devas esti entjero
       odd: devas esti nepara
@@ -142,6 +143,7 @@ eo:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -150,6 +152,7 @@ eo:
     format:
       delimiter: " "
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -174,13 +177,17 @@ eo:
           byte:
             one: bitoko
             other: bitokoj
+          eb: Eb
           gb: Gb
           kb: kb
           mb: Mb
+          pb: Pb
           tb: Tb
+          zb: Zb
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

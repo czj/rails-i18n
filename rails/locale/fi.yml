@@ -155,6 +155,7 @@ fi:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -163,6 +164,7 @@ fi:
     format:
       delimiter: " "
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -187,10 +189,13 @@ fi:
           byte:
             one: tavu
             other: tavua
+          eb: Et
           gb: Gt
           kb: kt
           mb: Mt
+          pb: Pt
           tb: Tt
+          zb: Zt
     percentage:
       format:
         delimiter: ''

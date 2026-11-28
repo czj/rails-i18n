@@ -156,6 +156,7 @@ id:
       format:
         delimiter: "."
         format: "%u%n"
+        negative_format: "-%u%n"
         precision: 2
         separator: ","
         significant: false
@@ -164,6 +165,7 @@ id:
     format:
       delimiter: "."
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -188,10 +190,13 @@ id:
           byte:
             one: Byte
             other: Byte
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

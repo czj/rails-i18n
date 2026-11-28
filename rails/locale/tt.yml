@@ -119,6 +119,7 @@ tt:
       invalid: мәгнәсе ялгыш
       less_than: "%{count} мәгнәсеннән азрак була ала"
       less_than_or_equal_to: "%{count} мәгнәсеннән азрак яки тигез була ала"
+      model_invalid: "Хаталар чыкты: %{errors}"
       not_a_number: сан тугел
       not_an_integer: бөтен сан түгел
       odd: җөп кенә була ала
@@ -151,6 +152,7 @@ tt:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -159,6 +161,7 @@ tt:
     format:
       delimiter: " "
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false

@@ -169,6 +169,7 @@ rm:
       format:
         delimiter: "'"
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -177,6 +178,7 @@ rm:
     format:
       delimiter: "'"
       precision: 2
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -200,13 +202,17 @@ rm:
             few: bytes
             many: bytes
             other: bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

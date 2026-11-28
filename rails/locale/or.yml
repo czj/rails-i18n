@@ -116,6 +116,7 @@ or:
       invalid: ଠିକ୍ ନୁହେଁ
       less_than: "%{count} ରୁ ଛୋଟ"
       less_than_or_equal_to: "%{count} ରୁ ଛୋଟ କିମ୍ବା ସମାନ ହେବାର ଅଛି"
+      model_invalid: "ସଠିକ୍ ନୁହ: %{errors}"
       not_a_number: ସଂଖ୍ଯ ନୁହେଁ
       not_an_integer: ଗଣନ ସଂଖ୍ଯା ହେବାର ଅଛି
       odd: ଅଯୁଗ୍ମ ହେବାର ଅଛି
@@ -140,6 +141,7 @@ or:
       format:
         delimiter: ","
         format: "%u%n"
+        negative_format: "-%u%n"
         precision: 2
         separator: "."
         significant: false
@@ -148,6 +150,7 @@ or:
     format:
       delimiter: ","
       precision: 3
+      round_mode: default
       separator: "."
       significant: ମିଥ୍ଯା
       strip_insignificant_zeros: ମିଥ୍ଯା
@@ -172,13 +175,17 @@ or:
           byte:
             one: Byte
             other: Bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

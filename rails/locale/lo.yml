@@ -94,6 +94,7 @@ lo:
       invalid: ບໍ່ຖືກ
       less_than: ຕ້ອງຕຳ່ກວ່າ %{count}
       less_than_or_equal_to: ຕ້ອງຕຳ່ກວ່າ ຫຼື ເທົ່າກັບ %{count}
+      model_invalid: "ການຢືນຢັນບໍ່ສຳເລັດ : %{errors}"
       not_a_number: ບໍ່ແມ່ນຕົວເລກ
       odd: ຕ້ອງເປັນເລກຄີກ
       taken: ຮັບເອົາໄປແລ້ວ
@@ -111,6 +112,7 @@ lo:
       format:
         delimiter: ","
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -119,6 +121,7 @@ lo:
     format:
       delimiter: ","
       precision: 3
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -142,13 +145,17 @@ lo:
             few: Bytes
             many: Bytes
             other: Bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

@@ -141,6 +141,7 @@ cnr:
       invalid: nije validno
       less_than: mora biti manje od %{count}
       less_than_or_equal_to: mora biti manje ili jednako %{count}
+      model_invalid: "Validacija nije uspjela: %{errors}"
       not_a_number: nije broj
       not_an_integer: mora biti cijeli broj
       odd: mora biti neparno
@@ -169,6 +170,7 @@ cnr:
       format:
         delimiter: "."
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -177,6 +179,7 @@ cnr:
     format:
       delimiter: "."
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: true
@@ -223,10 +226,13 @@ cnr:
             few: bajta
             many: bajtova
             other: bajtova
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ","

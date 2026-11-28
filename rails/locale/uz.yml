@@ -138,6 +138,7 @@ uz:
       invalid: noto'gri
       less_than: "%{count} dan kam"
       less_than_or_equal_to: "%{count} ga teng yoki kam"
+      model_invalid: "%{errors}ta hato bor."
       not_a_number: son emas
       not_an_integer: butun son emas
       odd: toq sonlar mumkin
@@ -176,6 +177,7 @@ uz:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -184,6 +186,7 @@ uz:
     format:
       delimiter: " "
       precision: 3
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -230,13 +233,17 @@ uz:
             few: bayt
             many: bayt
             other: bayt
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

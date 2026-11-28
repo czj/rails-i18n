@@ -116,6 +116,7 @@ hu:
       invalid: nem megfelelő
       less_than: kevesebb, mint %{count} kell legyen
       less_than_or_equal_to: legfeljebb %{count} lehet
+      model_invalid: Sikertelen validálás %{errors}
       not_a_number: nem szám
       not_an_integer: egész számnak kell lennie
       odd: páratlan kell legyen
@@ -140,6 +141,7 @@ hu:
       format:
         delimiter: ' '
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 0
         separator: ","
         significant: true
@@ -148,6 +150,7 @@ hu:
     format:
       delimiter: " "
       precision: 2
+      round_mode: default
       separator: ","
       significant: true
       strip_insignificant_zeros: true
@@ -172,13 +175,17 @@ hu:
           byte:
             one: bájt
             other: bájt
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''

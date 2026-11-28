@@ -164,6 +164,7 @@ fr-CA:
       format:
         delimiter: " "
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: ","
         significant: false
@@ -203,6 +204,7 @@ fr-CA:
           mb: Mo
           pb: Po
           tb: To
+          zb: Zo
     percentage:
       format:
         delimiter: ''

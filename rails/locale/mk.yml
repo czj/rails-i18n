@@ -116,6 +116,7 @@ mk:
       invalid: не е исправен
       less_than: мора да биде помало од %{count}
       less_than_or_equal_to: мора да биде помало или еднакво на %{count}
+      model_invalid: "неуспешна валидација: %{errors}"
       not_a_number: 'не е број '
       not_an_integer: не е цел број
       odd: мора да биде непарно
@@ -146,6 +147,7 @@ mk:
       format:
         delimiter: ","
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -154,6 +156,7 @@ mk:
     format:
       delimiter: "."
       precision: 3
+      round_mode: default
       separator: ","
       significant: false
       strip_insignificant_zeros: false
@@ -178,10 +181,13 @@ mk:
           byte:
             one: бајт
             other: бајти
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

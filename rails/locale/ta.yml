@@ -119,6 +119,7 @@ ta:
       invalid: செல்லுபடியானதல்ல
       less_than: "%{count} ஐ விட குறைவாக இருக்க வேண்டும்"
       less_than_or_equal_to: "%{count} குறைவாக அல்லது சமமாக இருக்க வேண்டும்"
+      model_invalid: "சரிபார்த்தல் தோல்வியுற்றது: %{errors}"
       not_a_number: ஒரு எண் அல்ல
       not_an_integer: ஒரு முழு எண்ணாக இருக்க வேண்டும்
       odd: ஒற்றைப்படை இருக்க வேண்டும்
@@ -151,6 +152,7 @@ ta:
       format:
         delimiter: ","
         format: "%u%n"
+        negative_format: "-%u%n"
         precision: 2
         separator: "."
         significant: false
@@ -159,6 +161,7 @@ ta:
     format:
       delimiter: ","
       precision: 3
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -183,10 +186,13 @@ ta:
           byte:
             one: Byte
             other: Bytes
+          eb: EB
           gb: GB
           kb: KB
           mb: MB
+          pb: PB
           tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

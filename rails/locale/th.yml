@@ -94,6 +94,7 @@ th:
       invalid: ไม่ถูกต้อง
       less_than: ต้องมีค่าน้อยกว่า %{count}
       less_than_or_equal_to: ต้องมีค่าน้อยกว่าหรือเท่ากับ %{count}
+      model_invalid: "ไม่ผ่านการตรวจสอบ: %{errors}"
       not_a_number: ไม่ใช่ตัวเลข
       not_an_integer: ไม่ใช่จำนวนเต็ม
       odd: ต้องเป็นจำนวนคี่
@@ -116,6 +117,7 @@ th:
       format:
         delimiter: ","
         format: "%n %u"
+        negative_format: "-%n %u"
         precision: 2
         separator: "."
         significant: false
@@ -124,6 +126,7 @@ th:
     format:
       delimiter: ","
       precision: 3
+      round_mode: default
       separator: "."
       significant: false
       strip_insignificant_zeros: false
@@ -153,6 +156,7 @@ th:
     percentage:
       format:
         delimiter: ''
+        format: "%n%"
     precision:
       format:
         delimiter: ''
