@@ -97,7 +97,7 @@ tl:
         one: isang buwan
         other: "%{count} buwan"
       x_years:
-        one: isang taon
+        one: "%{count} taon"
         other: "%{count} taon"
     prompts:
       second: segundo

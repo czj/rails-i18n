@@ -97,7 +97,7 @@ hi-IN:
         one: एक महीना
         other: "%{count} महीना"
       x_years:
-        one: एक साल
+        one: "%{count} साल"
         other: "%{count} साल"
     prompts:
       second: सेकंड
