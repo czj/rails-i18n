@@ -97,7 +97,7 @@ af, ar, az, be, bg, bn, bs, ca, cs, cy, csb, da, de, de-AT, de-CH, de-DE, dsb, d
 
 **Complete locales:**
 
-en, en-US, es, es-419, es-AR, es-CL, es-CO, es-CR, es-EC, es-ES, es-MX, es-NI, es-PA, es-PE, es-US, es-VE, fr, fr-CA, fr-CH, fr-FR, gd, ja, pt, pt-BR, ru, sc
+de, de-AT, de-CH, de-DE, en, en-AU, en-CA, en-CY, en-GB, en-IE, en-IN, en-NZ, en-TT, en-US, en-ZA, es, es-419, es-AR, es-CL, es-CO, es-CR, es-EC, es-ES, es-MX, es-NI, es-PA, es-PE, es-US, es-VE, fr, fr-CA, fr-CH, fr-FR, pt, pt-BR, tr, zh-TW
 
 **Locales with missing pluralization rules**
 
@@ -115,9 +115,6 @@ Currently, most locales are incomplete. Typically they lack the following keys:
 - `activerecord.errors.messages.record_invalid`
 - `activerecord.errors.messages.restrict_dependent_destroy.has_one`
 - `activerecord.errors.messages.restrict_dependent_destroy.has_many`
-
-The following keys should NOT be included:
-
 - `errors.messages.model_invalid`
 - `errors.messages.required`
 

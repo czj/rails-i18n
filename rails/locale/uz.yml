@@ -142,7 +142,7 @@ uz:
       invalid: noto'gri
       less_than: "%{count} dan kam"
       less_than_or_equal_to: "%{count} ga teng yoki kam"
-      model_invalid: "%{errors}ta hato bor."
+      model_invalid: "Tekshiruvdan o'tmadi: %{errors}"
       not_a_number: son emas
       not_an_integer: butun son emas
       odd: toq sonlar mumkin

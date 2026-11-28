@@ -120,7 +120,7 @@ hu:
       invalid: nem megfelelő
       less_than: kevesebb, mint %{count} kell legyen
       less_than_or_equal_to: legfeljebb %{count} lehet
-      model_invalid: Sikertelen validálás %{errors}
+      model_invalid: 'Sikertelen validálás: %{errors}'
       not_a_number: nem szám
       not_an_integer: egész számnak kell lennie
       odd: páratlan kell legyen

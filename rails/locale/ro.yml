@@ -131,7 +131,7 @@ ro:
       invalid: este invalid
       less_than: trebuie să fie mai mic decât %{count}
       less_than_or_equal_to: trebuie să fie mai mic sau egal cu %{count}
-      model_invalid: Validare nereuşită %{errors}
+      model_invalid: 'Validare nereușită: %{errors}'
       not_a_number: nu este un număr
       not_an_integer: trebuie să fie un mumăr întreg
       odd: trebuie să fie par
