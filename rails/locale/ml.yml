@@ -202,7 +202,7 @@ ml:
     percentage:
       format:
         delimiter: ''
-        format: "%n%"
+        format: ''
     precision:
       format:
         delimiter: ''

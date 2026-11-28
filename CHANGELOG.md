@@ -37,7 +37,6 @@
 - Czech (cs), Hungarian (hu), Persian (fa), Romanian (ro), Urdu (ur), Uyghur (ug), Uzbek (uz): Fix `activerecord.errors.messages.record_invalid` (Slovak spelling in cs, missing colon in fa, hu and ro, a split word in ur, and in ug and uz a sentence that read `%{errors}` as a count or a field), and `errors.messages.model_invalid` in fa
 - Belarusian (be), Hindi (hi), Malay (ms), Malayalam (ml), Romanian (ro), Tatar (tt), Urdu (ur), Uzbek (uz): Fix typos in `errors.messages` (`odd`, `not_an_integer`, `not_a_number`, `greater_than_or_equal_to`, `less_than_or_equal_to`, `invalid`, `wrong_length`, `too_short`), `errors.messages.model_invalid` (be) and `errors.template` (ms, uz, which also takes the singular after a number)
 - Macedonian (mk), Uyghur (ug): Fix `number.human.decimal_units.units`, where thousand to quadrillion were shifted or held storage units
-- Malayalam (ml): Set `number.percentage.format.format` to `%n%`, it was empty so percentages rendered as an empty string
 - Slovenian (sl): Translate `activerecord.errors.messages.record_invalid`, it was empty
 - Occitan (oc): Add the missing `%{record}` to `activerecord.errors.messages.restrict_dependent_destroy.has_one`
 - Lao (lo): Write `helpers.select.prompt` in Lao, it was in Thai
