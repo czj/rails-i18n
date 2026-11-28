@@ -119,7 +119,7 @@ tt:
       invalid: мәгнәсе ялгыш
       less_than: "%{count} мәгнәсеннән азрак була ала"
       less_than_or_equal_to: "%{count} мәгнәсеннән азрак яки тигез була ала"
-      not_a_number: сан тугел
+      not_a_number: сан түгел
       not_an_integer: бөтен сан түгел
       odd: так кына була ала
       other_than: "%{count} мәгнәсеннән икенче булырга тиеш"

@@ -27,11 +27,15 @@
 - Albanian (sq): Fix `errors.messages.other_than`, which read "must be greater than"
 - Bulgarian (bg), Galician (gl), Romanian (ro), Tatar (tt): Swap `errors.messages.even` and `errors.messages.odd`
 - Khmer (km): Fix `errors.messages.even`, which read "must be an integer"
-- Hindi (hi): Fix `number.human.decimal_units.units` million (दस लाख, it read 100 million), trillion and quadrillion
+- Hindi (hi, hi-IN): Fix `number.human.decimal_units.units` million (दस लाख, it read 100 million in hi and was garbled in hi-IN), trillion and quadrillion
+- Urdu (ur): Empty `number.human.decimal_units.units.unit`, which appended "Rs" to every number
+- Odia (or): Set `number.format.significant` and `strip_insignificant_zeros` to `false`, an Odia word made them true and rounded 1234.5678 to 1230
+- Arabic (ar): Fix `errors.messages.equal_to`, which spoke of a length
+- Portuguese (pt): Fix `errors.messages.present`, which read "can't be blank"
 - Lao (lo): Remove the Thai "น." from `time.formats.long` and `short`
 - Dzongkha (dz): Write `precision` with ASCII digits, the Tibetan ones loaded as strings and made the number helpers raise
-- Czech (cs), Hungarian (hu), Romanian (ro), Uzbek (uz): Fix `activerecord.errors.messages.record_invalid` (Slovak spelling in cs, missing colon in hu and ro, and in uz a sentence that read `%{errors}` as a count)
-- Hindi (hi), Malay (ms), Urdu (ur): Fix a typo in `errors.messages.odd`, `errors.messages.less_than_or_equal_to` and `errors.messages.too_short`
+- Czech (cs), Hungarian (hu), Persian (fa), Romanian (ro), Urdu (ur), Uyghur (ug), Uzbek (uz): Fix `activerecord.errors.messages.record_invalid` (Slovak spelling in cs, missing colon in fa, hu and ro, a split word in ur, and in ug and uz a sentence that read `%{errors}` as a count or a field), and `errors.messages.model_invalid` in fa
+- Belarusian (be), Hindi (hi), Malay (ms), Malayalam (ml), Romanian (ro), Tatar (tt), Urdu (ur), Uzbek (uz): Fix typos in error messages
 - Macedonian (mk), Uyghur (ug): Fix `number.human.decimal_units.units`, where thousand to quadrillion were shifted or held storage units
 - Malayalam (ml): Set `number.percentage.format.format` to `%n%`, it was empty so percentages rendered as an empty string
 - Slovenian (sl): Translate `activerecord.errors.messages.record_invalid`, it was empty

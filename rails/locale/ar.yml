@@ -154,7 +154,7 @@ ar:
       blank: لا يمكن أن يكون محتوى %{attribute} فارغاً
       confirmation: محتوى %{attribute} لا يتوافق مع %{attribute}
       empty: لا يمكن أن يكون محتوى %{attribute} فارغاً
-      equal_to: يجب أن يساوي طول %{attribute} %{count}
+      equal_to: يجب أن يكون عدد %{attribute} مساوياً لـ %{count}
       even: يجب أن يكون عدد %{attribute} زوجياً
       exclusion: حقل %{attribute} محجوز
       greater_than: يجب أن يكون عدد %{attribute} أكبر من %{count}

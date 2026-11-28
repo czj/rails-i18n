@@ -135,7 +135,7 @@ uz:
       greater_than: "%{count} dan yuqori"
       greater_than_or_equal_to: "%{count} ga teng yoki yuqori"
       inclusion: kutilmagan natija
-      invalid: noto'gri
+      invalid: noto'g'ri
       less_than: "%{count} dan kam"
       less_than_or_equal_to: "%{count} ga teng yoki kam"
       not_a_number: son emas
@@ -153,17 +153,17 @@ uz:
         many: uzunligi yetarli emas (%{count} ta simvoldan kam mumkin emas)
         other: uzunligi yetarli emas (%{count} ta simvoldan kam mumkin emas)
       wrong_length:
-        one: uzunligi noto'gri (uzunligi %{count} simvolga teng bulishi kerak)
-        few: uzunligi noto'gri (uzunligi %{count} simvolga teng bulishi kerak)
-        many: uzunligi noto'gri (uzunligi %{count} simvolga teng bulishi kerak)
-        other: uzunligi noto'gri (uzunligi %{count} simvolga teng bulishi kerak)
+        one: uzunligi noto'g'ri (uzunligi %{count} simvolga teng bo'lishi kerak)
+        few: uzunligi noto'g'ri (uzunligi %{count} simvolga teng bo'lishi kerak)
+        many: uzunligi noto'g'ri (uzunligi %{count} simvolga teng bo'lishi kerak)
+        other: uzunligi noto'g'ri (uzunligi %{count} simvolga teng bo'lishi kerak)
     template:
-      body: 'Quyidagilarda hatolar mavjud:'
+      body: 'Quyidagilarda xatolar mavjud:'
       header:
-        one: "%{count} ta hato sababli %{model}:ni saqlab bulmadi"
-        few: "%{count} ta hatolar sababli %{model}:ni saqlab bulmadi"
-        many: "%{count} ta hatolar sababli %{model}:ni saqlab bulmadi"
-        other: "%{count} ta hatolar sababli %{model}:ni saqlab bulmadi"
+        one: "%{count} ta xato sababli %{model}:ni saqlab bo'lmadi"
+        few: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
+        many: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
+        other: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
   helpers:
     select:
       prompt: 'Tanlang: '

@@ -128,7 +128,7 @@ ro:
       less_than: trebuie să fie mai mic decât %{count}
       less_than_or_equal_to: trebuie să fie mai mic sau egal cu %{count}
       not_a_number: nu este un număr
-      not_an_integer: trebuie să fie un mumăr întreg
+      not_an_integer: trebuie să fie un număr întreg
       odd: trebuie să fie impar
       taken: este deja folosit
       too_long: este prea lung (se pot folosi maximum %{count} caractere)

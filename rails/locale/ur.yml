@@ -3,7 +3,7 @@ ur:
   activerecord:
     errors:
       messages:
-        record_invalid: 'توثیق میں نا کا می: %{errors}'
+        record_invalid: 'توثیق میں ناکامی: %{errors}'
         restrict_dependent_destroy:
           has_one: ایک منحصر %{record} کی موجودگی کے باعث اس ریکارڈ کو حذف نہیں کیا
             جا سکتا
@@ -173,7 +173,7 @@ ur:
           quadrillion: کواڈریلن
           thousand: ہزار
           trillion: ٹریلن
-          unit: Rs
+          unit: ''
       format:
         delimiter: ''
         precision: 0

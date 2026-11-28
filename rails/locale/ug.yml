@@ -3,7 +3,7 @@ ug:
   activerecord:
     errors:
       messages:
-        record_invalid: "%{errors} دا خاتالىق بار"
+        record_invalid: 'تەكشۈرۈش مەغلۇپ بولدى: %{errors}'
         restrict_dependent_destroy:
           has_one: "%{record} بۇ مەلۇماتنى ئىشلىتىدۇ، شۇڭا ئۆچۈرگىلى بولمايدۇ"
           has_many: "%{record} بۇ مەلۇماتنى ئىشلىتىدۇ، شۇڭا ئۆچۈرگىلى بولمايدۇ"
