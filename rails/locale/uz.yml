@@ -160,10 +160,10 @@ uz:
     template:
       body: 'Quyidagilarda xatolar mavjud:'
       header:
-        one: "%{count} ta xato sababli %{model}:ni saqlab bo'lmadi"
-        few: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
-        many: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
-        other: "%{count} ta xatolar sababli %{model}:ni saqlab bo'lmadi"
+        one: "%{count} ta xato sababli %{model}ni saqlab bo'lmadi"
+        few: "%{count} ta xato sababli %{model}ni saqlab bo'lmadi"
+        many: "%{count} ta xato sababli %{model}ni saqlab bo'lmadi"
+        other: "%{count} ta xato sababli %{model}ni saqlab bo'lmadi"
   helpers:
     select:
       prompt: 'Tanlang: '
