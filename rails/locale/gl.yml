@@ -99,6 +99,9 @@ gl:
       x_months:
         one: "%{count} mes"
         other: "%{count} meses"
+      x_years:
+        one: "%{count} ano"
+        other: "%{count} anos"
     prompts:
       day: Día
       hour: Hora

@@ -96,6 +96,9 @@ pa:
       x_months:
         one: "%{count} ਮਹੀਨਾ"
         other: "%{count} ਮਹੀਨੇ"
+      x_years:
+        one: "%{count} ਸਾਲ"
+        other: "%{count} ਸਾਲ"
     prompts:
       second: ਸਕਿੰਟ
       minute: ਮਿੰਟ

@@ -96,6 +96,9 @@ ne:
       x_months:
         one: "%{count} महिना"
         other: "%{count} महिना"
+      x_years:
+        one: "%{count} बर्ष"
+        other: "%{count} बर्ष"
     prompts:
       second: सेकेण्ड
       minute: मिनेट

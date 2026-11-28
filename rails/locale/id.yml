@@ -99,6 +99,9 @@ id:
       x_months:
         one: sebulan
         other: "%{count} bulan"
+      x_years:
+        one: setahun
+        other: "%{count} tahun"
     prompts:
       second: Detik
       minute: Menit

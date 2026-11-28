@@ -96,6 +96,9 @@ mk:
       x_months:
         one: "%{count} месец"
         other: "%{count} месеци"
+      x_years:
+        one: "%{count} година"
+        other: "%{count} години"
     prompts:
       second: Секунди
       minute: Минута

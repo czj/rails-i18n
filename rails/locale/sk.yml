@@ -107,6 +107,10 @@ sk:
         one: mesiacom
         few: "%{count} mesiacmi"
         other: "%{count} mesiacmi"
+      x_years:
+        few: "%{count} rokmi"
+        one: rokom
+        other: "%{count} rokmi"
     prompts:
       second: Sekunda
       minute: Minúta

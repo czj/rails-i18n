@@ -96,6 +96,9 @@ eu:
       x_months:
         one: hilabete bat
         other: "%{count} hilabete"
+      x_years:
+        one: urte bat
+        other: "%{count} urte"
     prompts:
       second: Segundu
       minute: Minutu

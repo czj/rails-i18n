@@ -98,6 +98,9 @@ lb:
       x_months:
         one: "%{count} Mount"
         other: "%{count} Méint"
+      x_years:
+        one: "%{count} Joer"
+        other: "%{count} Joer"
     prompts:
       second: Sekonnen
       minute: Minutt

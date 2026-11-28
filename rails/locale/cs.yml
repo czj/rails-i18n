@@ -107,6 +107,10 @@ cs:
         one: měsícem
         few: "%{count} měsíci"
         other: "%{count} měsíci"
+      x_years:
+        few: "%{count} roky"
+        one: rokem
+        other: "%{count} roky"
     prompts:
       second: Sekunda
       minute: Minuta

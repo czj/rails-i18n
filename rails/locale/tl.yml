@@ -96,6 +96,9 @@ tl:
       x_months:
         one: isang buwan
         other: "%{count} buwan"
+      x_years:
+        one: isang taon
+        other: "%{count} taon"
     prompts:
       second: segundo
       minute: minuto

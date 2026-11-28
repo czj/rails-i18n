@@ -96,6 +96,9 @@ is:
       x_months:
         one: "%{count} mánuður"
         other: "%{count} mánuðir"
+      x_years:
+        one: "%{count} ár"
+        other: "%{count} ár"
     prompts:
       second: Sekúnda
       minute: Mínúta

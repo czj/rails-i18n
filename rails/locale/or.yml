@@ -96,6 +96,9 @@ or:
       x_months:
         one: "%{count} ମାସ"
         other: "%{count} ମାସ"
+      x_years:
+        one: "%{count} ବର୍ଷ"
+        other: "%{count} ବର୍ଷ"
     prompts:
       second: ସେକଣ୍ଢ
       minute: ମିନଟ

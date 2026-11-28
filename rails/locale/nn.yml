@@ -94,6 +94,9 @@ nn:
       x_months:
         one: "%{count} månad"
         other: "%{count} månader"
+      x_years:
+        one: "%{count} år"
+        other: "%{count} år"
     prompts:
       second: Sekund
       minute: Minutt

@@ -96,6 +96,9 @@ ug:
       x_months:
         one: بىر ئاي
         other: "%{count} ئاي"
+      x_years:
+        one: بىر يىل
+        other: "%{count} يىل"
     prompts:
       second: سىكنۇت
       minute: مىنۇت

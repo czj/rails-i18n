@@ -74,6 +74,7 @@ lo:
       x_minutes: "%{count} ນາທີ"
       x_days: "%{count} ມື້"
       x_months: "%{count} ເດືອນ"
+      x_years: "%{count} ປີ"
     prompts:
       second: ວິນາທີ
       minute: ນາທີ

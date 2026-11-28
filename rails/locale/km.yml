@@ -74,6 +74,7 @@ km:
       x_minutes: "%{count} នាទី"
       x_days: "%{count} ថ្ងៃ"
       x_months: "%{count} ខែ"
+      x_years: "%{count} ឆ្នាំ"
     prompts:
       second: វិនាទី
       minute: នាទី

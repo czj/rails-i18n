@@ -118,6 +118,11 @@ bs:
         few: "%{count} mjeseca"
         many: "%{count} mjeseci"
         other: "%{count} mjeseci"
+      x_years:
+        few: "%{count} godine"
+        many: "%{count} godina"
+        one: "%{count} godina"
+        other: "%{count} godina"
     prompts:
       second: sekundi
       minute: minut

@@ -96,6 +96,9 @@ bn:
       x_months:
         one: ১ মাস
         other: "%{count} মাস"
+      x_years:
+        one: "১ বছর"
+        other: "%{count} বছর"
     prompts:
       second: সেকেন্ড
       minute: মিনিট

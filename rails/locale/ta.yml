@@ -96,6 +96,9 @@ ta:
       x_months:
         one: "%{count} மாதம்"
         other: "%{count} மாதங்கள்"
+      x_years:
+        one: "%{count} ஆண்டு"
+        other: "%{count} ஆண்டுகள்"
     prompts:
       second: விநாடிகள்
       minute: நிமிடம்

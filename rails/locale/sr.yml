@@ -118,6 +118,11 @@ sr:
         few: "%{count} месеца"
         many: "%{count} месеци"
         other: "%{count} месеци"
+      x_years:
+        few: "%{count} године"
+        many: "%{count} година"
+        one: "%{count} година"
+        other: "%{count} година"
     prompts:
       second: Секунд
       minute: Минут

@@ -118,6 +118,11 @@ uz:
         few: "%{count} oy"
         many: "%{count} oy"
         other: "%{count} oy"
+      x_years:
+        few: "%{count} yil"
+        many: "%{count} yil"
+        one: "%{count} yil"
+        other: "%{count} yil"
     prompts:
       second: soniya
       minute: daqiqa

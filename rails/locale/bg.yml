@@ -96,6 +96,9 @@ bg:
       x_months:
         one: "%{count} месец"
         other: "%{count} месеца"
+      x_years:
+        one: "%{count} година"
+        other: "%{count} години"
     prompts:
       second: Секунда
       minute: Минута

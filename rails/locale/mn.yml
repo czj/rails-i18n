@@ -96,6 +96,9 @@ mn:
       x_months:
         one: "%{count} сар"
         other: "%{count} сар"
+      x_years:
+        one: "%{count} жил"
+        other: "%{count} жил"
     prompts:
       second: Секунд
       minute: Минут

@@ -107,6 +107,10 @@ ro:
         one: "%{count} lună"
         few: "%{count} luni"
         other: "%{count} luni"
+      x_years:
+        few: "%{count} ani"
+        one: "%{count} an"
+        other: "%{count} de ani"
     prompts:
       second: secunda
       minute: minutul

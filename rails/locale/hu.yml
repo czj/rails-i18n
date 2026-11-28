@@ -96,6 +96,9 @@ hu:
       x_months:
         one: "%{count} hónapja"
         other: "%{count} hónapja"
+      x_years:
+        one: "%{count} éve"
+        other: "%{count} éve"
     prompts:
       second: Másodperc
       minute: Perc

@@ -118,6 +118,11 @@ pl:
         few: "%{count} miesiące"
         many: "%{count} miesięcy"
         other: "%{count} miesięcy"
+      x_years:
+        few: "%{count} lata"
+        many: "%{count} lat"
+        one: "%{count} rok"
+        other: "%{count} lat"
     prompts:
       second: Sekundy
       minute: Minuta

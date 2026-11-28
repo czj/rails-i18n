@@ -96,6 +96,9 @@ tt:
       x_months:
         one: бер ай
         other: "%{count} ай"
+      x_years:
+        one: бер ел
+        other: "%{count} ел"
     prompts:
       second: Секунд
       minute: Минут

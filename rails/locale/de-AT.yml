@@ -97,6 +97,9 @@ de-AT:
       x_months:
         one: ein Monat
         other: "%{count} Monate"
+      x_years:
+        one: ein Jahr
+        other: "%{count} Jahre"
     prompts:
       second: Sekunden
       minute: Minuten

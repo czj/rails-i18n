@@ -140,6 +140,13 @@ ar:
         few: "%{count} أشهر"
         many: "%{count} شهر"
         other: "%{count} شهر"
+      x_years:
+        few: "%{count} سنوات"
+        many: "%{count} سنة"
+        one: سنة واحدة
+        other: "%{count} سنة"
+        two: سنتان
+        zero: صفر سنوات
     prompts:
       second: ثانية
       minute: دقيقة

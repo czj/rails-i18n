@@ -96,6 +96,9 @@ sw:
       x_months:
         one: mwezi %{count}
         other: miezi %{count}
+      x_years:
+        one: mwaka %{count}
+        other: miaka %{count}
     prompts:
       second: Sekunde
       minute: Dakika

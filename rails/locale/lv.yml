@@ -107,6 +107,10 @@ lv:
         zero: "%{count} mēneši"
         one: "%{count} mēnesis"
         other: "%{count} mēneši"
+      x_years:
+        one: "%{count} gads"
+        other: "%{count} gadi"
+        zero: "%{count} gadi"
     prompts:
       second: sekunde
       minute: minūte

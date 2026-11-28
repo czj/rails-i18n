@@ -96,6 +96,9 @@ kn:
       x_months:
         one: "%{count} ತಿಂಗಳು"
         other: "%{count} ತಿಂಗಳುಗಳು"
+      x_years:
+        one: "%{count} ವರುಷ"
+        other: "%{count} ವರುಷಗಳು"
     prompts:
       second: ಸೆಕೆಂಡು
       minute: ನಿಮಿಷ

@@ -74,6 +74,7 @@ vi:
       x_minutes: "%{count} phút"
       x_days: "%{count} ngày"
       x_months: "%{count} tháng"
+      x_years: "%{count} năm"
     prompts:
       second: Giây
       minute: Phút

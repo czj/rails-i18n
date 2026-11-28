@@ -98,6 +98,9 @@ ur:
       x_months:
         one: ایک ماہ
         other: "%{count} ماہ"
+      x_years:
+        one: ایک سال
+        other: "%{count} سال"
     prompts:
       second: سیکنڈ
       minute: منٹ

@@ -118,6 +118,11 @@ sl:
         two: 2 meseca
         few: "%{count} mesece"
         other: "%{count} mesecev"
+      x_years:
+        few: "%{count} leta"
+        one: "%{count} leto"
+        other: "%{count} let"
+        two: "%{count} leti"
     prompts:
       second: Sekunde
       minute: Minute

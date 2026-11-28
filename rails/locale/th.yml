@@ -74,6 +74,7 @@ th:
       x_minutes: "%{count} นาที"
       x_days: "%{count} วัน"
       x_months: "%{count} เดือน"
+      x_years: "%{count} ปี"
     prompts:
       second: วินาที
       minute: นาที

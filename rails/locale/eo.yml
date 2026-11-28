@@ -98,6 +98,9 @@ eo:
       x_months:
         one: "%{count} monato"
         other: "%{count} monatoj"
+      x_years:
+        one: "%{count} jaro"
+        other: "%{count} jaroj"
     prompts:
       second: Sekundo
       minute: Minuto

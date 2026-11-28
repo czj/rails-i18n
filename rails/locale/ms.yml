@@ -96,6 +96,9 @@ ms:
       x_months:
         one: "%{count} bulan"
         other: "%{count} bulan"
+      x_years:
+        one: "%{count} tahun"
+        other: "%{count} tahun"
     prompts:
       second: Saat
       minute: Minit
