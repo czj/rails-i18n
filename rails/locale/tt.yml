@@ -115,6 +115,7 @@ tt:
       exclusion: резервта саклау дигән әһәмияте бар
       greater_than: "%{count} мәгнәсеннән зур була ала"
       greater_than_or_equal_to: "%{count} мәгнәсеннән зур яки тигез була ала"
+      in: "%{count} арасында булырга тиеш"
       inclusion: мәгнәсе алдан исәпкә алынган түгел
       invalid: мәгнәсе ялгыш
       less_than: "%{count} мәгнәсеннән азрак була ала"
@@ -124,7 +125,9 @@ tt:
       not_an_integer: бөтен сан түгел
       odd: җөп кенә була ала
       other_than: "%{count} мәгнәсеннән икенче булырга тиеш"
+      password_too_long: бигрәк озын
       present: буш булырга тиеш
+      required: бар булырга тиеш
       taken: бар инде
       too_long:
         one: бигрәк озын (озынлыгы бердән озынрак була алмый)
@@ -196,10 +199,13 @@ tt:
           byte:
             one: байт
             other: байт
+          eb: ЭБ
           gb: ГБ
           kb: КБ
           mb: МБ
+          pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''

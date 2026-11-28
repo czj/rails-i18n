@@ -118,6 +118,7 @@ it-CH:
       exclusion: è riservato
       greater_than: deve essere superiore a %{count}
       greater_than_or_equal_to: deve essere superiore o uguale a %{count}
+      in: deve essere uno tra %{count}
       inclusion: non è incluso nella lista
       invalid: non è valido
       less_than: deve essere meno di %{count}
@@ -127,6 +128,7 @@ it-CH:
       not_an_integer: non è un intero
       odd: deve essere dispari
       other_than: devono essere di numero diverso da %{count}
+      password_too_long: è troppo lunga
       present: deve essere lasciato in bianco
       required: deve esistere
       taken: è già presente

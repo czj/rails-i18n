@@ -4,6 +4,9 @@ mk:
     errors:
       messages:
         record_invalid: 'неуспешна валидација: %{errors}'
+        restrict_dependent_destroy:
+          has_many: "Записот не може да се избрише бидејќи постојат зависни записи: %{record}"
+          has_one: "Записот не може да се избрише бидејќи постои зависен запис: %{record}"
   date:
     abbr_day_names:
     - Нед
@@ -112,6 +115,7 @@ mk:
       exclusion: не е достапно
       greater_than: мора да биде поголемо од %{count}
       greater_than_or_equal_to: мора да биде поголемо или еднакво на %{count}
+      in: мора да биде во опсегот %{count}
       inclusion: не е во листата
       invalid: не е исправен
       less_than: мора да биде помало од %{count}
@@ -120,6 +124,10 @@ mk:
       not_a_number: 'не е број '
       not_an_integer: не е цел број
       odd: мора да биде непарно
+      other_than: мора да биде различно од %{count}
+      password_too_long: е предолга
+      present: мора да биде празен
+      required: мора да постои
       taken: е зафатено
       too_long:
         one: е предолг (не повеќе од %{count} карактер)

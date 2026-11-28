@@ -4,6 +4,9 @@ kn:
     errors:
       messages:
         record_invalid: 'ತಪ್ಪು ಆಧಾರ: %{errors}'
+        restrict_dependent_destroy:
+          has_many: ಅವಲಂಬಿತ %{record} ಇರುವುದರಿಂದ ದಾಖಲೆಯನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ
+          has_one: ಒಂದು ಅವಲಂಬಿತ %{record} ಇರುವುದರಿಂದ ದಾಖಲೆಯನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ
   date:
     abbr_day_names:
     - ರವಿ
@@ -112,6 +115,7 @@ kn:
       exclusion: ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ
       greater_than: "%{count} ಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು"
       greater_than_or_equal_to: "%{count} ಕಿಂತ ಹೆಚ್ಚು ಅಥವಾ ಸಮಾನವಾಗಿರ ಇರಬೇಕು"
+      in: "%{count} ವ್ಯಾಪ್ತಿಯಲ್ಲಿರಬೇಕು"
       inclusion: ಪಟ್ಟಿಯಲ್ಲಿ ಶಾಮೀಲು ಆಗಿಲ್ಲ
       invalid: ನಿರರ್ಥಕವಾಗಿದೆ
       less_than: "%{count} ಕ್ಕಿಂತ ಕಡಿಮೆ ಆಗಿರಬೇಕು"
@@ -120,6 +124,10 @@ kn:
       not_a_number: ಸಂಖೆ ಆಗಿಲ್ಲ
       not_an_integer: ಸಂಖೆ ಆಗಿರಬೇಕು
       odd: ಬೆಸ ಆಗಿರಬೇಕು
+      other_than: "%{count} ಕ್ಕಿಂತ ಭಿನ್ನವಾಗಿರಬೇಕು"
+      password_too_long: ಬಹಳ ದೊಡ್ಡದಾಗಿದೆ
+      present: ಖಾಲಿ ಇರಬೇಕು
+      required: ಅಸ್ತಿತ್ವದಲ್ಲಿರಬೇಕು
       taken: ತೆಗೆದುಕೊಂಡಾಗಿದೆ
       too_long: ಬಹಳ ದೊಡ್ಡದಾಗಿದೆ (ಗರಿಷ್ಟ %{count} ಅಕ್ಷರಗಳು)
       too_short: ಬಹಳ ಚಿಕ್ಕದಾಗಿದೆ (ಕನಿಷ್ಠ %{count} ಅಕ್ಷರಗಳು)

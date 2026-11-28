@@ -93,6 +93,9 @@ sq:
       x_months:
         one: "%{count} muaj"
         other: "%{count} muaj"
+      x_seconds:
+        one: "%{count} sekondë"
+        other: "%{count} sekonda"
       x_years:
         one: "%{count} vit"
         other: "%{count} vjet"
@@ -115,6 +118,7 @@ sq:
       exclusion: është i rezervuar
       greater_than: duhet të jetë më i madh se %{count}
       greater_than_or_equal_to: duhet të jetë më i madh ose i barabartë me %{count}
+      in: duhet të jetë brenda %{count}
       inclusion: s’përfshihet te lista
       invalid: është i pavlefshëm
       less_than: duhet të jetë më i vogël se %{count}
@@ -124,6 +128,7 @@ sq:
       not_an_integer: duhet të jetë numër i plotë
       odd: duhet të jetë tek
       other_than: duhet të jetë më shumë se %{count}
+      password_too_long: është shumë i gjatë
       present: duhet të jetë e zbrazët
       required: duhet të ekzistojë
       taken: është zënë tashmë

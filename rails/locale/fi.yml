@@ -118,6 +118,7 @@ fi:
       exclusion: on varattu
       greater_than: täytyy olla suurempi kuin %{count}
       greater_than_or_equal_to: täytyy olla suurempi tai yhtä suuri kuin %{count}
+      in: täytyy olla välillä %{count}
       inclusion: ei löydy listasta
       invalid: on virheellinen
       less_than: täytyy olla pienempi kuin %{count}
@@ -126,6 +127,8 @@ fi:
       not_a_number: ei ole luku
       not_an_integer: täytyy olla kokonaisluku
       odd: täytyy olla pariton
+      other_than: täytyy olla eri kuin %{count}
+      password_too_long: on liian pitkä
       present: täytyy olla sisällötön
       required: täytyy olla
       taken: on jo käytössä

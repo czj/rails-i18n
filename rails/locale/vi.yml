@@ -93,6 +93,7 @@ vi:
       exclusion: đã được giành trước
       greater_than: phải lớn hơn %{count}
       greater_than_or_equal_to: phải lớn hơn hoặc bằng %{count}
+      in: phải nằm trong khoảng %{count}
       inclusion: không có trong danh sách
       invalid: không hợp lệ
       less_than: phải nhỏ hơn %{count}
@@ -102,6 +103,7 @@ vi:
       not_an_integer: phải là một số nguyên
       odd: phải là số lẻ
       other_than: cần phải khác %{count}
+      password_too_long: quá dài
       present: cần phải để trắng
       taken: đã tồn tại
       too_long: quá dài (tối đa %{count} ký tự)

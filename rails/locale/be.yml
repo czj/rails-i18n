@@ -142,6 +142,7 @@ be:
       exclusion: мае зарэзерваванае значэнне
       greater_than: павінна быць болей за %{count}
       greater_than_or_equal_to: павінна быць болей ці роўным %{count}
+      in: павінна быць у межах %{count}
       inclusion: значэнне не уключана ў спіс
       invalid: няправільнае значэнне
       less_than: павінна быць меней за %{count}
@@ -151,6 +152,7 @@ be:
       not_an_integer: павінна быць цэлай лічбай
       odd: павінна быць няцотным
       other_than: павінна адрознівацца ад %{count}
+      password_too_long: занадта доўгі
       present: павінна быць пустым
       required: не можа адсутнічаць
       taken: ўжо занята
@@ -250,6 +252,7 @@ be:
           mb: МБ
           pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''

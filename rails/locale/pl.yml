@@ -137,6 +137,7 @@ pl:
       exclusion: jest zarezerwowane
       greater_than: musi być większe od %{count}
       greater_than_or_equal_to: musi być większe lub równe %{count}
+      in: musi mieścić się w przedziale %{count}
       inclusion: nie znajduje się na liście dopuszczalnych wartości
       invalid: jest nieprawidłowe
       less_than: musi być mniejsze od %{count}
@@ -146,6 +147,7 @@ pl:
       not_an_integer: musi być liczbą całkowitą
       odd: musi być nieparzyste
       other_than: musi być inne niż %{count}
+      password_too_long: jest za długie
       present: musi być puste
       required: musi istnieć
       taken: zostało już zajęte

@@ -118,6 +118,7 @@ da:
       exclusion: er reserveret
       greater_than: skal være større end %{count}
       greater_than_or_equal_to: skal være større end eller lig med %{count}
+      in: skal være inden for %{count}
       inclusion: er ikke på listen
       invalid: er ikke gyldig
       less_than: skal være mindre end %{count}
@@ -127,6 +128,7 @@ da:
       not_an_integer: er ikke et heltal
       odd: skal være et ulige tal
       other_than: skal være forskellig fra %{count}
+      password_too_long: er for lang
       present: skal være tom
       required: skal udfyldes
       taken: er allerede brugt

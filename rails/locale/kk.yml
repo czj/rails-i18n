@@ -118,6 +118,7 @@ kk:
       exclusion: сақталған мағына
       greater_than: мәні %{count} санынан жоғары болуы керек
       greater_than_or_equal_to: мәні %{count} санынан жоғары немесе тең болуы керек
+      in: мәні %{count} аралығында болуы керек
       inclusion: күтпеген мағына
       invalid: қате мағына
       less_than: мәні %{count} санынан кем болуы керек
@@ -127,6 +128,7 @@ kk:
       not_an_integer: бүтін сан емес
       odd: тек тақ мәнге ие бола алады
       other_than: '%{count} санынан өзгеше болуы тиіс'
+      password_too_long: тым ұзын
       present: бос қалуы тиіс
       required: жоқ болуы мүмкін емес
       taken: бұрыннан бар
@@ -206,6 +208,7 @@ kk:
           mb: МБ
           pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''

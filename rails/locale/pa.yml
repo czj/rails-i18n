@@ -115,6 +115,7 @@ pa:
       exclusion: ਮੱਲਿਆ ਹੋਇਆ ਹੈ
       greater_than: "%{count} ਤੋਂ ਵਧੇਰੇ ਹੋਣਾ ਜਰੂਰੀ ਹੈ"
       greater_than_or_equal_to: "%{count} ਤੋਂ ਵਧੇਰੇ ਜਾਂ ਬਰਾਬਰ ਹੋਣਾ ਜਰੂਰੀ ਹੈ"
+      in: "%{count} ਦੇ ਵਿੱਚ ਹੋਣਾ ਜਰੂਰੀ ਹੈ"
       inclusion: ਇਸ ਲਿਸਟ ਵਿੱਚ ਸ਼ਾਮਿਲ ਨਹੀਂ ਹੈ
       invalid: ਨਾ-ਮੰਜੂਰਸ਼ੁਦਾ ਹੈ
       less_than: "%{count} ਤੋਂ ਘੱਟ ਹੋਣਾ ਜਰੂਰੀ ਹੈ"
@@ -124,7 +125,9 @@ pa:
       not_an_integer: ਜਰੂਰੀ ਹੈ ਕੇ ਪੂਰਨ ਅੰਕ ਹੋਵੇ
       odd: ਜਰੂਰੀ ਹੈ ਕੇ ਕਲ਼ੀ ਹੋਵੇ
       other_than: "%{count} ਦੀ ਜਗ੍ਹਾ ਹੋਰ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ"
+      password_too_long: ਲੰਬਾਈ ਜ਼ਿਆਦਾ ਹੈ
       present: ਜਰੂਰ ਖਾਲੀ ਹੋਵੇ
+      required: ਜਰੂਰ ਮੌਜੂਦ ਹੋਵੇ
       taken: ਪਹਿਲਾਂ ਹੀ ਮੱਲਿਆ ਹੋਇਆ ਹੈ
       too_long:
         one: ਲੰਬਾਈ ਜ਼ਿਆਦਾ ਹੈ (ਵੱਧ ਤੋਂ ਵੱਧ %{count} ਅੱਖਰ)

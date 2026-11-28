@@ -118,6 +118,7 @@ af:
       exclusion: is bespreek
       greater_than: moet meer wees as %{count}
       greater_than_or_equal_to: moet meer of gelykstaande wees aan %{count}
+      in: moet binne %{count} wees
       inclusion: is nie by die lys ingesluit nie
       invalid: is ongeldig
       less_than: moet minder wees as %{count}
@@ -127,6 +128,7 @@ af:
       not_an_integer: moet 'n heelgetal wees
       odd: moet onewe wees
       other_than: moet anders wees as %{count}
+      password_too_long: is te lank
       present: moet leeg wees
       required: moet bestaan
       taken: is reeds geneem

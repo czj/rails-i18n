@@ -4,6 +4,9 @@ mn:
     errors:
       messages:
         record_invalid: 'Шалгалт амжилтгүй: %{errors}'
+        restrict_dependent_destroy:
+          has_many: "Бичлэгийг устгах боломжгүй, учир нь хамааралтай бичлэгүүд байна: %{record}"
+          has_one: "Бичлэгийг устгах боломжгүй, учир нь хамааралтай бичлэг байна: %{record}"
   date:
     abbr_day_names:
     - Ня
@@ -112,6 +115,7 @@ mn:
       exclusion: бол ашиглахад хориотой
       greater_than: "%{count}-с их байх ёстой"
       greater_than_or_equal_to: "%{count}-с их юмуу эсвэл тэнцүү байх ёстой"
+      in: "%{count} хүрээнд байх ёстой"
       inclusion: жагсаалтанд алга байна
       invalid: буруу байна
       less_than: "%{count}-с бага байх ёстой"
@@ -120,6 +124,10 @@ mn:
       not_a_number: тоо биш байна
       not_an_integer: бүхэл тоо байх ёстой
       odd: сонгой байх ёстой
+      other_than: "%{count}-с өөр байх ёстой"
+      password_too_long: хэт урт байна
+      present: хоосон байх ёстой
+      required: заавал байх ёстой
       taken: аль хэдийн авчихсан байна
       too_long:
         one: урт байна (хамгийн уртдаа %{count} тэмдэгт)
@@ -181,10 +189,13 @@ mn:
           byte:
             one: Байт
             other: Байт
+          eb: ЭБ
           gb: ГБ
           kb: КБ
           mb: МБ
+          pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''

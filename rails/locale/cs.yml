@@ -126,6 +126,7 @@ cs:
       exclusion: je vyhrazeno pro jiný účel
       greater_than: musí být větší než %{count}
       greater_than_or_equal_to: musí být větší nebo rovno %{count}
+      in: musí být v rozsahu %{count}
       inclusion: není v seznamu povolených hodnot
       invalid: není platná hodnota
       less_than: musí být méně než %{count}
@@ -135,6 +136,7 @@ cs:
       not_an_integer: musí být celé číslo
       odd: musí být liché číslo
       other_than: musí být rozdílný/á/é od %{count}
+      password_too_long: je příliš dlouhé
       present: musí být prázdný/á/é
       required: musí existovat
       taken: již databáze obsahuje

@@ -115,6 +115,7 @@ ug:
       exclusion: مۇمكىن ئەمەس
       greater_than: "%{count} دىن چوڭ"
       greater_than_or_equal_to: "%{count} دىن چوڭ ياكى تەڭ"
+      in: "%{count} دائىرىسىدە بولۇشى كېرەك"
       inclusion: كۈتىلمىگەن نەتىجە
       invalid: ئىناۋەتسىز
       less_than: "%{count} دىن كىچىك"
@@ -124,7 +125,9 @@ ug:
       not_an_integer: پۈتۈن سان ئەمەس
       odd: تاق سان
       other_than: ئىناۋەتسىز ئۇزۇنلۇق (%{count} ھەرىپ بولماسلىقى كېرەك)
+      password_too_long: بەك ئۇزۇن
       present: بوش بولىشى كېرەك
+      required: مەۋجۇت بولۇشى كېرەك
       taken: ئىشلىتىپ بولۇنغان
       too_long:
         one: بەك ئۇزۇن (بىر ھەرىپ)

@@ -127,6 +127,7 @@ st:
       not_an_integer: e tšoanetse e be palo e felletseng
       odd: e tlameha ho makatsa
       other_than: e tlameha e be kholo ho %{count}
+      password_too_long: e telele haholo
       present: e tlameha ebe ha e na letho
       required: e tlameha ho ba teng
       taken: e sentse e nkuoe

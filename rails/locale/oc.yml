@@ -118,6 +118,7 @@ oc:
       exclusion: es reservat
       greater_than: deu èsser superior a %{count}
       greater_than_or_equal_to: deu èsser mai grand o egal a %{count}
+      in: deu èsser dins l’interval %{count}
       inclusion: es pas inclús dins la lista
       invalid: es pas valid
       less_than: deu èsser inferior a %{count}
@@ -127,6 +128,7 @@ oc:
       not_an_integer: deu èsser un nombre entièr
       odd: deu èsser un nombre impar
       other_than: deu èsser diferent de %{count}
+      password_too_long: es tròp long
       present: deu èsser void
       required: deu existir
       taken: es pas disponible

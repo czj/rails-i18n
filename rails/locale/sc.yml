@@ -128,6 +128,7 @@ sc:
       odd: depet èssere dìspari
       other_than: depet èssere unu nùmeru chi non siat %{count}
       in: "depet istare intre %{count}"
+      password_too_long: est tropu longu
       present: depet èssere lassadu in biancu
       required: depet esìstere
       taken: est giai presente

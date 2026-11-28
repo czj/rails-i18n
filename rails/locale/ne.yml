@@ -115,6 +115,7 @@ ne:
       exclusion: प्रयोगको लागी संरक्षित छ
       greater_than: "%{count} भन्दा बेसी हुनुपर्नेछ"
       greater_than_or_equal_to: "%{count} सँग बराबर अथवा बेसी हुनुपर्नेछ"
+      in: "%{count} भित्र हुनुपर्नेछ"
       inclusion: सुचीमा सामेल गरिएको छैन
       invalid: अमान्य छ
       less_than: "%{count} भन्दा कम हुनुपर्नेछ"
@@ -123,6 +124,10 @@ ne:
       not_a_number: अंक होईन
       not_an_integer: पुर्णाकं हुनुपर्नेछ
       odd: बिजोर संख्या हुनुपर्नेछ
+      other_than: "%{count} भन्दा फरक हुनुपर्नेछ"
+      password_too_long: धेरै लामो छ
+      present: खाली हुनुपर्नेछ
+      required: अवस्थित हुनुपर्नेछ
       taken: पहिल्यै प्रयोग गरीएको छ
       too_long:
         one: धेरै लामो छ (अधिक्तम %{count} character हो)
@@ -184,10 +189,13 @@ ne:
           byte:
             one: Byte
             other: Bytes
+          eb: इ.बी.
           gb: जि.बी.
           kb: के.बी.
           mb: एम.बी
+          pb: पि.बी.
           tb: टि.बी
+          zb: जेड.बी.
     percentage:
       format:
         delimiter: ''

@@ -4,6 +4,9 @@ tl:
     errors:
       messages:
         record_invalid: 'Nabigo ang pagpapatunay: %{errors}'
+        restrict_dependent_destroy:
+          has_many: Hindi maaaring burahin ang record dahil may umaasang %{record}
+          has_one: Hindi maaaring burahin ang record dahil may isang umaasang %{record}
   date:
     abbr_day_names:
     - Lin
@@ -112,6 +115,7 @@ tl:
       exclusion: nakalaan na
       greater_than: dapat na mas higit sa %{count}
       greater_than_or_equal_to: dapat na mas higit sa o katumbas ng %{count}
+      in: dapat na nasa loob ng %{count}
       inclusion: hindi kasama sa listahan
       invalid: hindi wasto
       less_than: dapat na mas mababa sa %{count}
@@ -120,6 +124,10 @@ tl:
       not_a_number: hindi isang numero
       not_an_integer: dapat na isang integer
       odd: dapat maging odd
+      other_than: dapat na iba sa %{count}
+      password_too_long: masyadong mahaba
+      present: dapat na walang laman
+      required: dapat na umiiral
       taken: ginagamit na
       too_long:
         one: masyadong mahaba (pinakamadami ay %{count} character)

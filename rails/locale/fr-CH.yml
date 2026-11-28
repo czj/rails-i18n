@@ -135,6 +135,7 @@ fr-CH:
       not_an_integer: doit être un nombre entier
       odd: doit être impair
       other_than: doit être différent de %{count}
+      password_too_long: est trop long
       present: doit être vide
       required: doit exister
       taken: n'est pas disponible

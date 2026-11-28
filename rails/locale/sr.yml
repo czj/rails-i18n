@@ -137,6 +137,7 @@ sr:
       exclusion: је резервисано
       greater_than: мора бити веће од %{count}
       greater_than_or_equal_to: мора бити веће или једнако %{count}
+      in: мора бити у опсегу %{count}
       inclusion: није у листи
       invalid: није исправно
       less_than: мора бити мање од %{count}
@@ -146,6 +147,7 @@ sr:
       not_an_integer: није цео број
       odd: мора бити непарно
       other_than: мора бити различито од %{count}
+      password_too_long: је предугачко
       present: мора бити празно
       required: мора постојати
       taken: је већ заузето
@@ -239,10 +241,13 @@ sr:
             few: бајта
             many: бајтова
             other: бајтова
+          eb: ЕБ
           gb: ГБ
           kb: КБ
           mb: МБ
+          pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''

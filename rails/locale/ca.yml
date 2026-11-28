@@ -118,6 +118,7 @@ ca:
       exclusion: està reservat
       greater_than: ha de ser més gran que %{count}
       greater_than_or_equal_to: ha de ser més gran o igual a %{count}
+      in: ha d'estar dins l'interval %{count}
       inclusion: no està inclós a la llista
       invalid: no és vàlid
       less_than: ha de ser menor que %{count}
@@ -127,6 +128,7 @@ ca:
       not_an_integer: ha de ser un enter
       odd: ha de ser senar
       other_than: ha de ser diferent de %{count}
+      password_too_long: és massa llarg
       present: ha d'estar en blanc
       required: ha d'existir
       taken: no està disponible

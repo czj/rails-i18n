@@ -117,6 +117,7 @@ ur:
       exclusion: مخصوص ہے
       greater_than: "%{count} سے زیادہ ہونا چاہیے"
       greater_than_or_equal_to: "%{count} سے بڑا یا برابر ہونا چاہیے"
+      in: "%{count} کے اندر ہونا چاہیے"
       inclusion: فہرست میں شامل نہیں ہے
       invalid: باطل ہے
       less_than: "%{count} سے کم ہونا چاہیے"
@@ -126,7 +127,9 @@ ur:
       not_an_integer: ایک عدد صحیح ہونا ضروری ہے
       odd: طاق ہونا ضروری ہے
       other_than: "%{count} کے علاوہ کسی اور کا ہونا لازمی ہے"
+      password_too_long: بہت طویل ہے
       present: خالی ہونا ضروری ہے
+      required: موجود ہونا ضروری ہے
       taken: پہلے سے ہی استعمال میں ہے
       too_long:
         one: بہت طویل ہے (زیادہ سے زیادہ ایک حرف)

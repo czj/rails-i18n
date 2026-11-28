@@ -140,6 +140,7 @@ lt:
       not_an_integer: privalo būti sveikas skaičius
       odd: turi būti nelyginis skaičius
       other_than: privalo būti kitoks nei %{count}
+      password_too_long: per ilgas
       present: turi būti tuščias
       required: turi egzistuoti
       taken: jau užimtas

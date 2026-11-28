@@ -131,6 +131,7 @@ mg:
       not_an_integer: tsy maintsy isa tsotra
       odd: tsy maintsy impair
       other_than: tsy maintsy hafa noho ny %{count}
+      password_too_long: dia lava loatra
       present: tsy maintsy banga
       required: tsy maintsy misy
       taken: tsy misy

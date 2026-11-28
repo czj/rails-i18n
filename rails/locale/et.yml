@@ -118,6 +118,7 @@ et:
       exclusion: on reserveeritud
       greater_than: peab olema suurem kui %{count}
       greater_than_or_equal_to: peab olema suurem või võrdne arvuga %{count}
+      in: peab olema vahemikus %{count}
       inclusion: ei leidu nimekirjas
       invalid: ei ole korrektne
       less_than: peab olema vähem kui %{count}
@@ -127,6 +128,7 @@ et:
       not_an_integer: peab olema täisarv
       odd: peab olema paaritu arv
       other_than: peab olema midagi muud kui %{count}
+      password_too_long: on liiga pikk
       present: peab olema täitmata
       required: peab olemas olema
       taken: on juba võetud

@@ -118,6 +118,7 @@ fy:
       exclusion: is reservearre
       greater_than: moat grutter wêze as %{count}
       greater_than_or_equal_to: moat grutter wêze as, of lyk oan %{count}
+      in: moat binnen %{count} lizze
       inclusion: stiet net yn 'e list
       invalid: is ûnjildich
       less_than: moat lytser wêze as %{count}
@@ -127,6 +128,7 @@ fy:
       not_an_integer: moat in hiel getal wêze
       odd: moat ûneven wêze
       other_than: moat oars wêze as %{count}
+      password_too_long: is te lang
       present: moat blanko wêze
       required: moat der wêze
       taken: is al ynnommen

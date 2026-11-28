@@ -4,6 +4,9 @@ ro:
     errors:
       messages:
         record_invalid: Validare nereuşită %{errors}
+        restrict_dependent_destroy:
+          has_many: Înregistrarea nu poate fi ștearsă deoarece de ea depind %{record}
+          has_one: Înregistrarea nu poate fi ștearsă deoarece de ea depinde %{record}
   date:
     abbr_day_names:
     - dum
@@ -123,6 +126,7 @@ ro:
       exclusion: este rezervat
       greater_than: trebuie să fie mai mare decât %{count}
       greater_than_or_equal_to: trebuie să fie mai mare sau egal cu %{count}
+      in: trebuie să fie în intervalul %{count}
       inclusion: nu este inclus în listă
       invalid: este invalid
       less_than: trebuie să fie mai mic decât %{count}
@@ -131,6 +135,10 @@ ro:
       not_a_number: nu este un număr
       not_an_integer: trebuie să fie un mumăr întreg
       odd: trebuie să fie par
+      other_than: trebuie să fie diferit de %{count}
+      password_too_long: este prea lung
+      present: trebuie să rămână necompletat
+      required: trebuie să existe
       taken: este deja folosit
       too_long: este prea lung (se pot folosi maximum %{count} caractere)
       too_short: este prea scurt (minimum de caractere este %{count})

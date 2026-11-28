@@ -4,6 +4,9 @@ lo:
     errors:
       messages:
         record_invalid: 'ການຢືນຢັນບໍ່ສຳເລັດ : %{errors}'
+        restrict_dependent_destroy:
+          has_many: ບໍ່ສາມາດລຶບຂໍ້ມູນໄດ້ ເພາະຍັງມີ %{record} ທີ່ຂຶ້ນກັບຂໍ້ມູນນີ້
+          has_one: ບໍ່ສາມາດລຶບຂໍ້ມູນໄດ້ ເພາະຍັງມີ %{record} ທີ່ຂຶ້ນກັບຂໍ້ມູນນີ້
   date:
     abbr_day_names:
     - ອາທິດ
@@ -90,13 +93,19 @@ lo:
       exclusion: ມີການຈອງໄວ້ແລ້ວ
       greater_than: ຕ້ອງສູງກວ່າ %{count}
       greater_than_or_equal_to: ຕ້ອງສູງກວ່າ ຫຼື ເທົ່າກັບ %{count}
+      in: ຕ້ອງຢູ່ໃນຊ່ວງ %{count}
       inclusion: ບໍ່ໄດ້ຮວມຢູ່ໃນບັນຊີລາຍການ
       invalid: ບໍ່ຖືກ
       less_than: ຕ້ອງຕຳ່ກວ່າ %{count}
       less_than_or_equal_to: ຕ້ອງຕຳ່ກວ່າ ຫຼື ເທົ່າກັບ %{count}
       model_invalid: "ການຢືນຢັນບໍ່ສຳເລັດ : %{errors}"
       not_a_number: ບໍ່ແມ່ນຕົວເລກ
+      not_an_integer: ຕ້ອງເປັນຈຳນວນເຕັມ
       odd: ຕ້ອງເປັນເລກຄີກ
+      other_than: ຕ້ອງບໍ່ເທົ່າກັບ %{count}
+      password_too_long: ຍາວໂພດ
+      present: ຕ້ອງວ່າງໄວ້
+      required: ຕ້ອງມີ
       taken: ຮັບເອົາໄປແລ້ວ
       too_long: ຍາວໂພດ (ສູງສຸດຄື %{count} ຕົວອັກສອນ)
       too_short: ສັ້ນໂພດ (ຕຳ່ສຸດຄື %{count} ຕົວອັກສອນ)
@@ -107,6 +116,10 @@ lo:
   helpers:
     select:
       prompt: โปรดเลือก
+    submit:
+      create: ສ້າງ %{model}
+      submit: ບັນທຶກ %{model}
+      update: ປັບປຸງ %{model}
   number:
     currency:
       format:
@@ -129,6 +142,11 @@ lo:
       decimal_units:
         format: "%n %u"
         units:
+          billion: ຕື້
+          million: ລ້ານ
+          quadrillion: ພັນລ້ານລ້ານ
+          thousand: ພັນ
+          trillion: ລ້ານລ້ານ
           unit: ''
       format:
         delimiter: ''

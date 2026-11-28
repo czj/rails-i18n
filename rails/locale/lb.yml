@@ -117,6 +117,7 @@ lb:
       exclusion: ass reservéiert
       greater_than: muss méi grouss wéi %{count} sinn
       greater_than_or_equal_to: muss méi grouss oder gläich si wéi %{count}
+      in: muss am Intervall %{count} sinn
       inclusion: ass net an der Lëscht dran
       invalid: ass net valabel
       less_than: muss méi kleng wéi %{count} sinn
@@ -126,7 +127,9 @@ lb:
       not_an_integer: muss eng ganz Zuel sinn
       odd: muss ongerued sinn
       other_than: muss anescht si wéi %{count}
+      password_too_long: ass ze laang
       present: muss eidel sinn
+      required: muss existéieren
       taken: gouf scho geholl
       too_long:
         one: ass ze laang (Maximal %{count} Zeechen)

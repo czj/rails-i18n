@@ -93,6 +93,7 @@ km:
       exclusion: មិនអនុញ្ញាតឱ្យប្រើ
       greater_than: ត្រូវតែច្រើនជាង %{count}
       greater_than_or_equal_to: ត្រូវតែច្រើនជាងឬស្មើ %{count}
+      in: ត្រូវតែស្ថិតនៅក្នុងចន្លោះ %{count}
       inclusion: មិនមាននៅក្នុងបញ្ជី
       invalid: មិនត្រឹមត្រូវ
       less_than: ត្រូវតែតិចជាង %{count}
@@ -102,7 +103,9 @@ km:
       not_an_integer: ត្រូវតែជាចំនួនគត់
       odd: ត្រូវតែជាចំនួនសេស
       other_than: ត្រូវតែខុសពី %{count}
+      password_too_long: វែងពេក
       present: ត្រូវតែរំលង
+      required: ត្រូវតែមាន
       taken: មានរួចហើយ
       too_long: វែងពេក (យ៉ាងច្រើន %{count} តួ)
       too_short: ខ្លីពេក (យ៉ាងតិច %{count} តួ)
@@ -150,6 +153,17 @@ km:
         precision: 3
         significant: true
         strip_insignificant_zeros: true
+      storage_units:
+        format: "%n %u"
+        units:
+          byte: បៃ
+          eb: EB
+          gb: GB
+          kb: KB
+          mb: MB
+          pb: PB
+          tb: TB
+          zb: ZB
     percentage:
       format:
         delimiter: ''

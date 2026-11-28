@@ -115,6 +115,7 @@ sv-FI:
       exclusion: är reserverat
       greater_than: måste vara större än %{count}
       greater_than_or_equal_to: måste vara större än eller lika med %{count}
+      in: måste vara inom %{count}
       inclusion: finns inte i listan
       invalid: har fel format
       less_than: måste vara mindre än %{count}
@@ -124,6 +125,7 @@ sv-FI:
       not_an_integer: måste vara ett heltal
       odd: måste vara udda
       other_than: måste vara annat än %{count}
+      password_too_long: är för lång
       present: får inte anges
       required: måste finnas
       taken: används redan

@@ -94,6 +94,7 @@ zh-CN:
       exclusion: 是保留关键字
       greater_than: 必须大于%{count}
       greater_than_or_equal_to: 必须大于或等于%{count}
+      in: 必须在%{count}范围内
       inclusion: 不包含于列表中
       invalid: 是无效的
       less_than: 必须小于%{count}
@@ -103,6 +104,7 @@ zh-CN:
       not_an_integer: 必须是整数
       odd: 必须为单数
       other_than: 长度非法（不可为%{count}个字符）
+      password_too_long: 过长
       present: 必须是空白
       required: 必须存在
       taken: 已经被使用

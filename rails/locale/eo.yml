@@ -4,6 +4,9 @@ eo:
     errors:
       messages:
         record_invalid: 'Validado malsukcesis: %{errors}'
+        restrict_dependent_destroy:
+          has_many: Ne eblas forigi la rikordon ĉar dependaj %{record} ekzistas
+          has_one: Ne eblas forigi la rikordon ĉar dependa %{record} ekzistas
   date:
     abbr_day_names:
     - dim
@@ -114,6 +117,7 @@ eo:
       exclusion: ne estas disponebla
       greater_than: devas superi %{count}
       greater_than_or_equal_to: devas superi aŭ egali %{count}
+      in: devas esti en la intervalo %{count}
       inclusion: ne estas inkluzivita de la listo
       invalid: estas nevalida
       less_than: devas malsuperi %{count}
@@ -122,6 +126,10 @@ eo:
       not_a_number: ne estas nombro
       not_an_integer: devas esti entjero
       odd: devas esti nepara
+      other_than: devas esti alia ol %{count}
+      password_too_long: estas tro longa
+      present: devas esti malplena
+      required: devas ekzisti
       taken: ne estas disponebla
       too_long: estas tro longa (maksimume %{count} karekteroj)
       too_short: estas tro mallonga (minimume %{count} karakteroj)

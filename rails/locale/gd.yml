@@ -152,6 +152,7 @@ gd:
       not_an_integer: feumaidh seo a bhith ’na àireamh shlàn
       odd: feumaidh seo a bhith ’na àireamh chòrr
       other_than: chan fhaod seo a bhith %{count}
+      password_too_long: tha seo ro fhada
       present: feumaidh seo a bhith bàn
       required: feumaidh seo a bhith ann
       taken: tha seo aig rud eile mu thràth

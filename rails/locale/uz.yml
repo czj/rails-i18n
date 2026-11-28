@@ -4,6 +4,9 @@ uz:
     errors:
       messages:
         record_invalid: "%{errors}ta hato bor."
+        restrict_dependent_destroy:
+          has_many: "Yozuvni o'chirib bo'lmaydi, chunki bog'liq yozuvlar mavjud: %{record}"
+          has_one: "Yozuvni o'chirib bo'lmaydi, chunki bog'liq yozuv mavjud: %{record}"
   date:
     abbr_day_names:
     - Ya
@@ -134,6 +137,7 @@ uz:
       exclusion: mumkin emas
       greater_than: "%{count} dan yuqori"
       greater_than_or_equal_to: "%{count} ga teng yoki yuqori"
+      in: "%{count} oralig'ida bo'lishi kerak"
       inclusion: kutilmagan natija
       invalid: noto'gri
       less_than: "%{count} dan kam"
@@ -142,6 +146,10 @@ uz:
       not_a_number: son emas
       not_an_integer: butun son emas
       odd: toq sonlar mumkin
+      other_than: "%{count} dan farqli bo'lishi kerak"
+      password_too_long: uzunligi yetarligidan ortiq
+      present: bo'sh bo'lishi kerak
+      required: mavjud bo'lishi kerak
       taken: band
       too_long:
         one: uzunligi yetarligidan ortiq (%{count} ta simvoldan yuqori mumkin emas)

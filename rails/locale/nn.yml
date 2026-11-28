@@ -113,6 +113,7 @@ nn:
       exclusion: er reservert
       greater_than: må vera større enn %{count}
       greater_than_or_equal_to: må vera større enn eller lik %{count}
+      in: må vera innanfor %{count}
       inclusion: er ikkje inkludert i lista
       invalid: er ugyldig
       less_than: må vera mindre enn %{count}
@@ -122,6 +123,7 @@ nn:
       not_an_integer: er ikkje eit heiltal
       odd: må vera oddetal
       other_than: må vera noko anna enn %{count}
+      password_too_long: er for lang
       present: må vera blank
       required: må eksistera
       taken: er allereie i bruk

@@ -4,6 +4,9 @@ or:
     errors:
       messages:
         record_invalid: 'ସଠିକ୍ ନୁହ: %{errors}'
+        restrict_dependent_destroy:
+          has_many: ରେକର୍ଡ ବିଲୋପ କରାଯାଇପାରିବ ନାହିଁ କାରଣ ନିର୍ଭରଶୀଳ %{record} ଅଛି
+          has_one: ରେକର୍ଡ ବିଲୋପ କରାଯାଇପାରିବ ନାହିଁ କାରଣ ଗୋଟିଏ ନିର୍ଭରଶୀଳ %{record} ଅଛି
   date:
     abbr_day_names:
     - ରବି
@@ -112,6 +115,7 @@ or:
       exclusion: ସୁରଖିତ ଅଟେ
       greater_than: "%{count} ରୁ ବଡ ହେବାର ଅଛି"
       greater_than_or_equal_to: "%{count} ରୁ ବଡ କିମ୍ବା ସମାନ ହେବାର ଅଛି"
+      in: "%{count} ମଧ୍ୟରେ ହେବାର ଅଛି"
       inclusion: ସୁଚୀ ରେ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ
       invalid: ଠିକ୍ ନୁହେଁ
       less_than: "%{count} ରୁ ଛୋଟ"
@@ -120,6 +124,10 @@ or:
       not_a_number: ସଂଖ୍ଯ ନୁହେଁ
       not_an_integer: ଗଣନ ସଂଖ୍ଯା ହେବାର ଅଛି
       odd: ଅଯୁଗ୍ମ ହେବାର ଅଛି
+      other_than: "%{count} ରୁ ଭିନ୍ନ ହେବାର ଅଛି"
+      password_too_long: ଅତି ଦୀର୍ଘ ଅଟେ
+      present: ଖାଲି ହେବାର ଅଛି
+      required: ବିଦ୍ୟମାନ ରହିବାର ଅଛି
       taken: ଗ୍ରହଣ  କରା ଯାଇଛି
       too_long: ଦିର୍ଘତମ ଅଟେ(ଅତ୍ୟଧୀକ %{count} ଅଖ୍ଯର)
       too_short: ଅତି ସଂଖିପ୍ତ ଅଟେ (ଅତ୍ଯଳ୍ପ %{count} ଅଖ୍ଯର ଅଟେ)

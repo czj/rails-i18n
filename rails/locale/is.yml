@@ -115,6 +115,7 @@ is:
       exclusion: er frátekið
       greater_than: þarf að vera stærri en %{count}
       greater_than_or_equal_to: þarf að vera stærri en eða jafngilt %{count}
+      in: þarf að vera innan %{count}
       inclusion: er ekki í listanum
       invalid: er ógilt
       less_than: þarf að vera minna en %{count}
@@ -124,7 +125,9 @@ is:
       not_an_integer: þarf að vera heiltala
       odd: þarf að vera oddatala
       other_than: verður að vera annað en %{count}
+      password_too_long: er of langt
       present: verður að vera autt
+      required: verður að vera til
       taken: er þegar í notkun
       too_long:
         one: er of langt (má mest vera %{count} stafur)

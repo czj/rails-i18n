@@ -4,6 +4,9 @@ sl:
     errors:
       messages:
         record_invalid: ''
+        restrict_dependent_destroy:
+          has_many: "Zapisa ni mogoče izbrisati, ker obstajajo odvisni zapisi: %{record}"
+          has_one: "Zapisa ni mogoče izbrisati, ker obstaja odvisen zapis: %{record}"
   date:
     abbr_day_names:
     - ned
@@ -134,12 +137,19 @@ sl:
       exclusion: je rezervirano
       greater_than: mora biti večje kot %{count}
       greater_than_or_equal_to: mora biti večje ali enako %{count}
+      in: mora biti v razponu %{count}
       inclusion: ni vključeno v seznam
       invalid: je nepravilno
       less_than: mora biti manj kot %{count}
       less_than_or_equal_to: mora biti manj ali enako %{count}
+      model_invalid: "Preverjanje ni uspelo: %{errors}"
       not_a_number: ni številka
+      not_an_integer: mora biti celo število
       odd: mora biti liho
+      other_than: mora biti različno od %{count}
+      password_too_long: je predolgo
+      present: mora biti prazno
+      required: mora obstajati
       taken: je že zasedeno
       too_long: je predolgo (dovoljeno je do %{count} znakov)
       too_short: je prekratko (zahtevano je najmanj %{count} znakov)
@@ -151,6 +161,13 @@ sl:
         two: Dve napaki preprečujeta, da bi shranili %{model}
         few: "%{count} napake preprečujejo, da bi shranili %{model}"
         other: "%{count} napak preprečuje, da bi shranili %{model}"
+  helpers:
+    select:
+      prompt: Izberite
+    submit:
+      create: Ustvari %{model}
+      submit: Shrani %{model}
+      update: Posodobi %{model}
   number:
     currency:
       format:
@@ -173,6 +190,27 @@ sl:
       decimal_units:
         format: "%n %u"
         units:
+          billion:
+            few: milijarde
+            one: milijarda
+            other: milijard
+            two: milijardi
+          million:
+            few: milijoni
+            one: milijon
+            other: milijonov
+            two: milijona
+          quadrillion:
+            few: bilijarde
+            one: bilijarda
+            other: bilijard
+            two: bilijardi
+          thousand: tisoč
+          trillion:
+            few: bilijoni
+            one: bilijon
+            other: bilijonov
+            two: bilijona
           unit: ''
       format:
         delimiter: ''

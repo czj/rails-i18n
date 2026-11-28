@@ -118,6 +118,7 @@ id:
       exclusion: sudah digunakan
       greater_than: harus lebih besar dari %{count}
       greater_than_or_equal_to: harus sama atau lebih besar dari %{count}
+      in: harus dalam rentang %{count}
       inclusion: tidak termasuk
       invalid: tidak valid
       less_than: harus lebih kecil dari %{count}
@@ -127,6 +128,7 @@ id:
       not_an_integer: harus bilangan bulat
       odd: harus ganjil
       other_than: harus selain %{count}
+      password_too_long: terlalu panjang
       present: harus kosong
       required: harus ada
       taken: sudah digunakan

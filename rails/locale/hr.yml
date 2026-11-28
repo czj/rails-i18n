@@ -142,6 +142,7 @@ hr:
       exclusion: je rezerviran
       greater_than: mora biti veći od %{count}
       greater_than_or_equal_to: mora biti veći ili jednak %{count}
+      in: mora biti u rasponu %{count}
       inclusion: nije u listi
       invalid: nije ispravan
       less_than: mora biti manji od %{count}
@@ -151,6 +152,7 @@ hr:
       not_an_integer: nije cijeli broj
       odd: mora biti neparan
       other_than: mora biti različit od %{count}
+      password_too_long: je predugačka
       present: mora biti prazan
       required: mora biti unesen
       taken: je već zauzet

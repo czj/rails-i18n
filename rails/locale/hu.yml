@@ -4,6 +4,9 @@ hu:
     errors:
       messages:
         record_invalid: Sikertelen validálás %{errors}
+        restrict_dependent_destroy:
+          has_many: A rekord nem törölhető, mert léteznek tőle függő %{record}
+          has_one: A rekord nem törölhető, mert létezik tőle függő %{record}
   date:
     abbr_day_names:
     - v.
@@ -112,6 +115,7 @@ hu:
       exclusion: nem elérhető
       greater_than: nagyobb kell legyen, mint %{count}
       greater_than_or_equal_to: legalább %{count} kell legyen
+      in: a(z) %{count} tartományba kell esnie
       inclusion: nincs a listában
       invalid: nem megfelelő
       less_than: kevesebb, mint %{count} kell legyen
@@ -120,6 +124,10 @@ hu:
       not_a_number: nem szám
       not_an_integer: egész számnak kell lennie
       odd: páratlan kell legyen
+      other_than: nem lehet %{count}
+      password_too_long: túl hosszú
+      present: üresnek kell lennie
+      required: léteznie kell
       taken: már foglalt
       too_long: túl hosszú (nem lehet több %{count} karakternél)
       too_short: túl rövid (legalább %{count} karakter kell legyen)

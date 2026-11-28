@@ -118,6 +118,7 @@ nl:
       exclusion: is gereserveerd
       greater_than: moet groter zijn dan %{count}
       greater_than_or_equal_to: moet groter dan of gelijk zijn aan %{count}
+      in: moet binnen %{count} liggen
       inclusion: is niet in de lijst opgenomen
       invalid: is ongeldig
       less_than: moet minder zijn dan %{count}
@@ -127,6 +128,7 @@ nl:
       not_an_integer: moet een geheel getal zijn
       odd: moet oneven zijn
       other_than: moet anders zijn dan %{count}
+      password_too_long: is te lang
       present: moet leeg zijn
       required: moet bestaan
       taken: is al in gebruik

@@ -4,6 +4,9 @@ he:
     errors:
       messages:
         record_invalid: 'האימות נכשל: %{errors}'
+        restrict_dependent_destroy:
+          has_many: לא ניתן למחוק את הרשומה מכיוון שקיימות רשומות תלויות מסוג %{record}
+          has_one: לא ניתן למחוק את הרשומה מכיוון שקיימת רשומה תלויה מסוג %{record}
   date:
     abbr_day_names:
     - א
@@ -114,6 +117,7 @@ he:
       exclusion: לא זמין
       greater_than: חייב להיות גדול מ- %{count}
       greater_than_or_equal_to: חייב להיות גדול או שווה ל- %{count}
+      in: חייב להיות בטווח %{count}
       inclusion: לא נכלל ברשימה
       invalid: לא תקין
       less_than: חייב להיות קטן מ- %{count}
@@ -122,6 +126,10 @@ he:
       not_a_number: חייב להיות מספר
       not_an_integer: חייב להיות מספר שלם
       odd: חייב להיות אי זוגי
+      other_than: חייב להיות שונה מ- %{count}
+      password_too_long: ארוך מדי
+      present: חייב להיות ריק
+      required: חייב להיות קיים
       taken: כבר בשימוש
       too_long: ארוך מדי (יותר מ- %{count} תווים)
       too_short: קצר מדי (פחות מ- %{count} תווים)
@@ -177,10 +185,13 @@ he:
           byte:
             one: בייט
             other: בתים
+          eb: אקסה-בייט
           gb: ג'יגה-בייט
           kb: קילו-בייט
           mb: מגה-בייט
+          pb: פטה-בייט
           tb: טרה-בייט
+          zb: זטה-בייט
     percentage:
       format:
         delimiter: ''

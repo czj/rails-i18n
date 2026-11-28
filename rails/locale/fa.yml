@@ -119,6 +119,7 @@ fa:
       exclusion: رزرو است
       greater_than: باید بزرگتر از %{count} باشد
       greater_than_or_equal_to: باید بزرگتر یا برابر %{count} باشد
+      in: باید در محدوده %{count} باشد
       inclusion: در لیست موجود نیست
       invalid: نامعتبر است
       less_than: باید کمتر از %{count} باشد
@@ -128,6 +129,7 @@ fa:
       not_an_integer: عدد صحیح نیست
       odd: باید فرد باشد
       other_than: باید غیر از %{count} باشد
+      password_too_long: بیش از حد بلند است
       present: باید خالی باشد
       required: باید وجود داشته باشد
       taken: پیشتر گرفته شده
@@ -185,10 +187,13 @@ fa:
           byte:
             one: بایت
             other: بایت
+          eb: اگزابایت
           gb: گیگابایت
           kb: کیلوبایت
           mb: مگابایت
+          pb: پتابایت
           tb: ترابایت
+          zb: زتابایت
     percentage:
       format:
         delimiter: ''

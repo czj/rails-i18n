@@ -176,6 +176,7 @@ cy:
       not_an_integer: heb fod yn rhif llawn
       odd: rhaid bod yn odrif
       other_than: rhaid bod yn wahanol na %{count}
+      password_too_long: yn rhy hir
       present: rhaid bod yn wag
       required: rhaid bodoli
       taken: wedi'i gymryd yn barod

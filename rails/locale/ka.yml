@@ -4,6 +4,9 @@ ka:
     errors:
       messages:
         record_invalid: 'დადასტურება წარუმატებელია: %{errors}'
+        restrict_dependent_destroy:
+          has_many: "ჩანაწერის წაშლა შეუძლებელია, რადგან არსებობს დამოკიდებული ჩანაწერები: %{record}"
+          has_one: "ჩანაწერის წაშლა შეუძლებელია, რადგან არსებობს დამოკიდებული ჩანაწერი: %{record}"
   date:
     abbr_day_names:
     - კვ
@@ -115,6 +118,7 @@ ka:
       exclusion: რეზერვირებულია
       greater_than: უნდა იყოს %{count}-ზე მეტი
       greater_than_or_equal_to: უნდა იყოს %{count}-ზე მეტი ან ტოლი
+      in: უნდა იყოს %{count}-ის ფარგლებში
       inclusion: არ არის სიაში
       invalid: არასწორია
       less_than: უნდა იყოს %{count}-ზე ნაკლები
@@ -124,6 +128,7 @@ ka:
       not_an_integer: არ არის მთელი რიცხვი
       odd: უნდა იყოს კენტი
       other_than: უნდა განსხვავდებოდეს %{count}-გან
+      password_too_long: არის ძალიან გრძელი
       present: უნდა იყოს ცარიელი
       required: უნდა არსებობდეს
       taken: უკვე დაკავებულია

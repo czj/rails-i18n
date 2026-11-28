@@ -118,6 +118,7 @@ te:
       exclusion: ప్రత్యేకించబడింది
       greater_than: "%{count} కంటే ఎక్కువ ఉండాలి"
       greater_than_or_equal_to: "%{count} కంటే ఎక్కువ లేదా సమానంగా ఉండాలి"
+      in: "%{count} పరిధిలో ఉండాలి"
       inclusion: జాబితాలో చేర్చబడలేదు
       invalid: చెల్లనిది
       less_than: "%{count} కంటే తక్కువ ఉండాలి"
@@ -127,6 +128,7 @@ te:
       not_an_integer: పూర్ణాంకంగా ఉండాలి
       odd: బేసి సంఖ్య అయి ఉండాలి
       other_than: "%{count} కన్నా వేరు ఉండాలి"
+      password_too_long: చాలా పొడవుగా ఉంది
       present: ఖాళీగా ఉండాలి
       required: ఉనికిలో ఉండాలి
       taken: ఇప్పటికే తీసుకోబడింది

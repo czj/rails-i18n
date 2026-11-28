@@ -4,6 +4,9 @@ ms:
     errors:
       messages:
         record_invalid: 'Pengesahan gagal: %{errors}'
+        restrict_dependent_destroy:
+          has_many: Tidak dapat memadam rekod kerana masih terdapat %{record} yang bergantung
+          has_one: Tidak dapat memadam rekod kerana masih terdapat satu %{record} yang bergantung
   date:
     abbr_day_names:
     - Ahd
@@ -112,6 +115,7 @@ ms:
       exclusion: telah terpelihara
       greater_than: mesti lebih dari %{count}
       greater_than_or_equal_to: mesti melibihi atau sama dengan %{count}
+      in: mesti dalam julat %{count}
       inclusion: tidak termasuk dalam senarai
       invalid: adalah tidak laku
       less_than: mesti kurang daripada %{count}
@@ -120,6 +124,10 @@ ms:
       not_a_number: bukan nombor
       not_an_integer: mestilah integer
       odd: mesti ganjil
+      other_than: mesti tidak sama dengan %{count}
+      password_too_long: terlalu panjang
+      present: mesti dikosongkan
+      required: mesti wujud
       taken: telah digunakan
       too_long:
         one: terlalu panjang (maksima adalah %{count} karakter)

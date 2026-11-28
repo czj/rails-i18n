@@ -159,6 +159,7 @@ ar:
       exclusion: حقل %{attribute} محجوز
       greater_than: يجب أن يكون عدد %{attribute} أكبر من %{count}
       greater_than_or_equal_to: يجب أن يكون عدد %{attribute} أكبر أو يساوي %{count}
+      in: يجب أن يكون عدد %{attribute} ضمن %{count}
       inclusion: "%{attribute} غير وارد في القائمة"
       invalid: محتوى %{attribute} غير صالح
       less_than: يجب أن يكون عدد %{attribute} أصغر من %{count}
@@ -174,7 +175,9 @@ ar:
         few: طول %{attribute} يجب ألاّ يكون %{count} أحرف
         many: طول %{attribute} يجب ألاّ يكون %{count} حرفاً
         other: طول %{attribute} يجب ألاّ يكون %{count} حرفاً
+      password_too_long: محتوى %{attribute} أطول من اللّازم
       present: يجب ترك حقل %{attribute} فارغاً
+      required: يجب أن يكون %{attribute} موجوداً
       taken: حقل %{attribute} محجوز مسبقاً
       too_long:
         zero: محتوى %{attribute} أطول من اللّازم (الحد الأقصى هو ولا حرف)

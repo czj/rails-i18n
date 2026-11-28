@@ -126,6 +126,7 @@ lv:
       exclusion: nav pieejams
       greater_than: ir jābūt lielākam par %{count}
       greater_than_or_equal_to: ir jābūt lielākam vai vienādam ar %{count}
+      in: ir jābūt diapazonā %{count}
       inclusion: nav iekļauts sarakstā
       invalid: nav derīgs
       less_than: ir jābūt mazākam par %{count}
@@ -135,6 +136,7 @@ lv:
       not_an_integer: ir jābūt veselam skaitlim
       odd: ir jābūt nepāra skaitlim
       other_than: jābūt citam nekā %{count}
+      password_too_long: ir par garu
       present: jābūt tukšam
       required: ir jābūt
       taken: ir jau aizņemts

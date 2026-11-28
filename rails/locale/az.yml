@@ -115,6 +115,7 @@ az:
       exclusion: qorunur
       greater_than: "%{count}-dən böyük olmalıdır"
       greater_than_or_equal_to: böyük və ya %{count}-ə bərabər olmalıdır
+      in: "%{count} aralığında olmalıdır"
       inclusion: siyahiyə daxil deyil
       invalid: yanlışdır
       less_than: "%{count}-dən kiçik olmalıdır"
@@ -124,6 +125,7 @@ az:
       not_an_integer: tam rəqəm olmalıdır
       odd: tək olmalıdır
       other_than: "%{count}-dən fərqli olmalıdır"
+      password_too_long: çox uzundur
       present: boş olmalıdır
       required: mövcud olmalıdır
       taken: artıq mövcuddur

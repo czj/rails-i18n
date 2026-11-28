@@ -4,6 +4,9 @@ th:
     errors:
       messages:
         record_invalid: 'ไม่ผ่านการตรวจสอบ: %{errors}'
+        restrict_dependent_destroy:
+          has_many: ไม่สามารถลบข้อมูลได้ เนื่องจากยังมี %{record} ที่ขึ้นอยู่กับข้อมูลนี้
+          has_one: ไม่สามารถลบข้อมูลได้ เนื่องจากยังมี %{record} ที่ขึ้นอยู่กับข้อมูลนี้
   date:
     abbr_day_names:
     - อา
@@ -90,6 +93,7 @@ th:
       exclusion: ไม่ได้รับอนุญาตให้ใช้
       greater_than: ต้องมากกว่า %{count}
       greater_than_or_equal_to: ต้องมากกว่าหรือเท่ากับ %{count}
+      in: ต้องอยู่ในช่วง %{count}
       inclusion: ไม่ได้อยู่ในรายการ
       invalid: ไม่ถูกต้อง
       less_than: ต้องมีค่าน้อยกว่า %{count}
@@ -98,6 +102,10 @@ th:
       not_a_number: ไม่ใช่ตัวเลข
       not_an_integer: ไม่ใช่จำนวนเต็ม
       odd: ต้องเป็นจำนวนคี่
+      other_than: ต้องมีค่าไม่เท่ากับ %{count}
+      password_too_long: ยาวเกินไป
+      present: ต้องเว้นว่างเอาไว้
+      required: ต้องมีอยู่
       taken: ถูกใช้ไปแล้ว
       too_long: ยาวเกินไป (ต้องไม่เกิน %{count} ตัวอักษร)
       too_short: สั้นเกินไป (ต้องยาวกว่า %{count} ตัวอักษร)
@@ -149,10 +157,13 @@ th:
         format: "%n %u"
         units:
           byte: ไบต์
+          eb: เอกซะไบต์
           gb: จิกะไบต์
           kb: กิโลไบต์
           mb: เมกะไบต์
+          pb: เพตะไบต์
           tb: เทระไบต์
+          zb: เซตตะไบต์
     percentage:
       format:
         delimiter: ''

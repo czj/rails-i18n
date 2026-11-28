@@ -152,6 +152,7 @@ uk:
       not_an_integer: не є цілим числом
       odd: має бути непарним
       other_than: має відрізнятись від %{count}
+      password_too_long: занадто довгий
       present: має бути пустим
       required: не може бути порожнім
       taken: вже зайнятий
@@ -245,10 +246,13 @@ uk:
             few: байти
             many: байтів
             other: байту
+          eb: ЕБ
           gb: ГБ
           kb: кБ
           mb: МБ
+          pb: ПБ
           tb: ТБ
+          zb: ЗБ
     percentage:
       format:
         delimiter: ''
