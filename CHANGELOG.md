@@ -25,6 +25,7 @@
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
 - Belarusian (be): Use a comma as decimal separator and a space as thousands delimiter (CLDR)
 - Luxembourgish (lb): Use a comma as decimal separator and a dot as thousands delimiter (CLDR)
+- Norwegian Nynorsk (nn): Use a comma as decimal separator and a space as thousands delimiter, as in nb (CLDR)
 
 ## 8.1.0 (2025-11-24)
 
