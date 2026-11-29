@@ -24,6 +24,7 @@
 - Add missing require of `bigdecimal/util` before use of `Numeric#to_d` in one/few/other rule used for `bs`, `hr` and `sr` #1188
 - Icelandic (is): Pluralize 21, 31, 101, … as `one`, like 1 (CLDR)
 - Belarusian (be): Use a comma as decimal separator and a space as thousands delimiter (CLDR)
+- Luxembourgish (lb): Use a comma as decimal separator and a dot as thousands delimiter (CLDR)
 
 ## 8.1.0 (2025-11-24)
 
